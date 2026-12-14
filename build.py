@@ -99,7 +99,7 @@ for key, title in FAMILIES:
     sec.append('')
 open(f'{ROOT}/README.md', 'w').write(f"""# Polyhedra in polyhedra
 
-Our submissions to the [Polyhedra in Polyhedra wiki]({WIKI}) ([alejandrozu/platonic-packing]({UP})): pack n polyhedra
+My submissions to the [Polyhedra in Polyhedra wiki]({WIKI}) ([alejandrozu/platonic-packing]({UP})): pack n polyhedra
 inside a polyhedron container as small as possible.
 
 **Site: [{URL}]({URL})**
@@ -155,7 +155,7 @@ for key, title in FAMILIES:
                     + (f' · up to {pct(max(r["gains"]))} smaller' if r['gains'] else '') + '</span>'
                     f'<span>{reflinks(r, lambda num, url, st: f"<a href={chr(34)}{url}{chr(34)}>#{num}</a>")}</span></figcaption></figure>')
     cards.append(f'<h2>{title}</h2>\n<div class="grid">\n' + '\n'.join(figs) + '\n</div>')
-desc = "Our submissions to the Polyhedra in Polyhedra wiki: pack n polyhedra inside a polyhedron container as small as possible."
+desc = "My submissions to the Polyhedra in Polyhedra wiki: pack n polyhedra inside a polyhedron container as small as possible."
 og = sorted(rows, key=lambda r: -(r['best'][0] or 0))[0]['cat']
 open(f'{ROOT}/.nojekyll', 'w').close()
 open(f'{ROOT}/index.html', 'w').write(f"""<!DOCTYPE html>
@@ -208,7 +208,7 @@ open(f'{ROOT}/index.html', 'w').write(f"""<!DOCTYPE html>
 <main>
   <a class="back" href="https://jonathangun.github.io/">← Jonathan Yudi Gunawan</a>
   <h1>Polyhedra in polyhedra</h1>
-  <p class="lede">Our submissions to the <a href="{WIKI}">Polyhedra in Polyhedra wiki</a>: pack n polyhedra inside a polyhedron container as small as possible.</p>
+  <p class="lede">My submissions to the <a href="{WIKI}">Polyhedra in Polyhedra wiki</a>: pack n polyhedra inside a polyhedron container as small as possible.</p>
   <p class="note">Click a picture for all records of that problem.</p>
 {chr(10).join(cards)}
   <h2>Check it</h2>

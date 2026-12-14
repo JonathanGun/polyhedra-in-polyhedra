@@ -1,6 +1,6 @@
 # Polyhedra in polyhedra
 
-Our submissions to the [Polyhedra in Polyhedra wiki](https://polyhedrainpolyhedra.wiki/) ([alejandrozu/platonic-packing](https://github.com/alejandrozu/platonic-packing)): pack n polyhedra
+My submissions to the [Polyhedra in Polyhedra wiki](https://polyhedrainpolyhedra.wiki/) ([alejandrozu/platonic-packing](https://github.com/alejandrozu/platonic-packing)): pack n polyhedra
 inside a polyhedron container as small as possible.
 
 **Site: [https://jonathangun.github.io/polyhedra-in-polyhedra/](https://jonathangun.github.io/polyhedra-in-polyhedra/)**

@@ -99,20 +99,14 @@ for key, title in FAMILIES:
     sec.append('')
 open(f'{ROOT}/README.md', 'w').write(f"""# Polyhedra in polyhedra
 
-How small can a polyhedron be and still hold n unit copies of another? The [Polyhedra in Polyhedra wiki]({WIKI})
-(repository [alejandrozu/platonic-packing]({UP})) keeps a certified archive of the best known answers for Platonic, Archimedean
-and Catalan solids, prisms and antiprisms. This repository holds the {files:,} packings we submitted to it: {problems:,} problems
-in {len(rows)} families, each smaller than the archive's certified value when filed. Most were first found on
-[PolyPack](https://polypack.fly.dev), which hosts the same problems.
+Our submissions to the [Polyhedra in Polyhedra wiki]({WIKI}) ([alejandrozu/platonic-packing]({UP})): pack n polyhedra
+inside a polyhedron container as small as possible.
 
 **Site: [{URL}]({URL})**
 
 - {accepted} accepted into the archive with [PR #190]({UP}/pull/190) on 2026-12-04.
 - The rest are in {len(opened)} issues filed 2026-12-04 to 2026-12-06, waiting for review as of {today}.
 - Median gain {pct(statistics.median(allg))}, largest {pct(max(allg))}, against the archive at commit 1a849b3 (2026-12-04).
-
-Records move on: the wiki has the current best. A certified packing stays true either way, as an upper bound, so every
-packing here is kept with the date and issue it was filed in.
 
 ## Checking
 
@@ -161,8 +155,7 @@ for key, title in FAMILIES:
                     + (f' · up to {pct(max(r["gains"]))} smaller' if r['gains'] else '') + '</span>'
                     f'<span>{reflinks(r, lambda num, url, st: f"<a href={chr(34)}{url}{chr(34)}>#{num}</a>")}</span></figcaption></figure>')
     cards.append(f'<h2>{title}</h2>\n<div class="grid">\n' + '\n'.join(figs) + '\n</div>')
-desc = (f"{files:,} certified packings of Platonic, Archimedean and Catalan solids, prisms and antiprisms in 3D containers, "
-        f"submitted to the Polyhedra in Polyhedra wiki: {problems:,} problems in {len(rows)} families.")
+desc = "Our submissions to the Polyhedra in Polyhedra wiki: pack n polyhedra inside a polyhedron container as small as possible."
 og = sorted(rows, key=lambda r: -(r['best'][0] or 0))[0]['cat']
 open(f'{ROOT}/.nojekyll', 'w').close()
 open(f'{ROOT}/index.html', 'w').write(f"""<!DOCTYPE html>
@@ -215,26 +208,14 @@ open(f'{ROOT}/index.html', 'w').write(f"""<!DOCTYPE html>
 <main>
   <a class="back" href="https://jonathangun.github.io/">← Jonathan Yudi Gunawan</a>
   <h1>Polyhedra in polyhedra</h1>
-  <p class="lede">How small can a polyhedron be and still hold n unit copies of another? The <a href="{WIKI}">Polyhedra in Polyhedra wiki</a>
-    keeps a certified archive of the best known answers. These are the packings we submitted to it, each smaller than the archive's
-    value when filed and each certified in exact arithmetic. Most were first found on <a href="https://polypack.fly.dev">PolyPack</a>,
-    which hosts the same problems.</p>
-  <div class="stats">
-    <div><b>{files:,}</b><span>packings submitted</span></div>
-    <div><b>{len(rows)}</b><span>problem families</span></div>
-    <div><b>{accepted}</b><span>accepted so far</span></div>
-  </div>
-  <p class="note">{accepted} were accepted with <a href="{UP}/pull/190">PR #190</a> on 4 December 2026; the rest are in {len(opened)} issues
-    filed 4 to 6 December, waiting for review as of {today}. Records move on: the wiki has the current best, and every packing here
-    is kept with the issue it was filed in. Each picture is the family's largest gain, drawn with the wiki's own figure script;
-    click it for every record.</p>
+  <p class="lede">Our submissions to the <a href="{WIKI}">Polyhedra in Polyhedra wiki</a>: pack n polyhedra inside a polyhedron container as small as possible.</p>
+  <p class="note">Click a picture for all records of that problem.</p>
 {chr(10).join(cards)}
   <h2>Check it</h2>
   <pre>git clone {GH}
 git clone {UP}
 python3 platonic-packing/certify_general.py polyhedra-in-polyhedra/records/cubindod/n009/2026-12-06-issue224.json</pre>
-  <p class="note">certify_general.py, from the wiki's repository, proves in exact arithmetic that each piece lies in the container and
-    no two overlap. Search: basin hopping over rigid-body poses with a penalty-method local step. Written with Claude.</p>
+  <p class="note">certify_general.py comes from the wiki's repository.</p>
   <footer><a href="{GH}">Repository</a><a href="{WIKI}">Polyhedra in Polyhedra wiki</a><a href="https://polypack.fly.dev">PolyPack</a><a href="https://jonathangun.github.io/">Other projects</a></footer>
 </main>
 </body>

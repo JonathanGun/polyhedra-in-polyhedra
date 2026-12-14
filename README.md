@@ -1,19 +1,13 @@
 # Polyhedra in polyhedra
 
-How small can a polyhedron be and still hold n unit copies of another? The [Polyhedra in Polyhedra wiki](https://polyhedrainpolyhedra.wiki/)
-(repository [alejandrozu/platonic-packing](https://github.com/alejandrozu/platonic-packing)) keeps a certified archive of the best known answers for Platonic, Archimedean
-and Catalan solids, prisms and antiprisms. This repository holds the 2,326 packings we submitted to it: 2,133 problems
-in 85 families, each smaller than the archive's certified value when filed. Most were first found on
-[PolyPack](https://polypack.fly.dev), which hosts the same problems.
+Our submissions to the [Polyhedra in Polyhedra wiki](https://polyhedrainpolyhedra.wiki/) ([alejandrozu/platonic-packing](https://github.com/alejandrozu/platonic-packing)): pack n polyhedra
+inside a polyhedron container as small as possible.
 
 **Site: [https://jonathangun.github.io/polyhedra-in-polyhedra/](https://jonathangun.github.io/polyhedra-in-polyhedra/)**
 
 - 75 accepted into the archive with [PR #190](https://github.com/alejandrozu/platonic-packing/pull/190) on 2026-12-04.
 - The rest are in 31 issues filed 2026-12-04 to 2026-12-06, waiting for review as of 2026-12-14.
 - Median gain 0.0781%, largest 9.84%, against the archive at commit 1a849b3 (2026-12-04).
-
-Records move on: the wiki has the current best. A certified packing stays true either way, as an upper bound, so every
-packing here is kept with the date and issue it was filed in.
 
 ## Checking
 

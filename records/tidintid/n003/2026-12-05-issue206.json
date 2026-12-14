@@ -1,0 +1,54 @@
+{
+ "problem": "min/truncated_icosidodecahedron_in_truncated_icosidodecahedron",
+ "piece": "truncated_icosidodecahedron",
+ "container": "truncated_icosidodecahedron",
+ "n": 3,
+ "s": 2.07585,
+ "s_plus": "2.07585+",
+ "s_full": 2.0758536923375,
+ "measure": "edge length of the container divided by the edge length of the pieces",
+ "clearance": {
+  "min_pair_gap_target": 1e-07,
+  "wall_gap_target": 1e-07,
+  "min_pair_gap": 1.0000020674009713e-07,
+  "min_wall_gap": 1.0000024985856726e-07
+ },
+ "format": "[x, y, z, qw, qx, qy, qz] per piece: a copy of the canonical piece solid (src/solids.json, 50-digit coordinates in src/solids_hp.json) rotated by the scalar-first quaternion q and centred at (x, y, z); container = s_full x canonical container solid, centred at the origin, canonical orientation",
+ "method": "basin hopping over rigid-body poses, local step a quadratic penalty method with the container scale as a variable (separating-plane overlap and containment penalties, L-BFGS, penalty weight raised until overlap vanishes); clearance added with src/claim.py make_claim_fast",
+ "date": "2026-12-05",
+ "pieces": [
+  [
+   3.143847293436694,
+   1.5374886652588458,
+   2.001725952605846,
+   0.9875583821168247,
+   0.12720579621193642,
+   0.048554370109077226,
+   0.07867401390673943
+  ],
+  [
+   -1.9895718621956333,
+   -3.155503036946976,
+   1.5267153189085938,
+   0.9878856209321538,
+   -0.07762188783258941,
+   -0.12553720168217522,
+   0.047929672214680384
+  ],
+  [
+   -1.5429729896016249,
+   2.0051334935137137,
+   -3.1372337195215,
+   0.9877249516134503,
+   -0.04699585881598755,
+   0.07963158346053113,
+   -0.12589527445430046
+  ]
+ ],
+ "title": "3 truncated icosidodecahedron in a truncated icosidodecahedron",
+ "found_by": "joegun",
+ "credit": "joegun",
+ "source": "https://polypack.fly.dev",
+ "polypack_problem": "polyhedra/tidintid/3",
+ "polypack_s": 2.0758536496395403
+}

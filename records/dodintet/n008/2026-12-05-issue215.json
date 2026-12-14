@@ -1,0 +1,99 @@
+{
+ "problem": "min/dodecahedron_in_tetrahedron",
+ "piece": "dodecahedron",
+ "container": "tetrahedron",
+ "n": 8,
+ "s": 10.92623,
+ "s_plus": "10.92623+",
+ "s_full": 10.9262376572714,
+ "measure": "edge length of the container divided by the edge length of the pieces",
+ "clearance": {
+  "min_pair_gap_target": 1e-07,
+  "wall_gap_target": 1e-07,
+  "min_pair_gap": 1.0000020219497918e-07,
+  "min_wall_gap": 1.0000001138266157e-07
+ },
+ "format": "[x, y, z, qw, qx, qy, qz] per piece: a copy of the canonical piece solid (src/solids.json, 50-digit coordinates in src/solids_hp.json) rotated by the scalar-first quaternion q and centred at (x, y, z); container = s_full x canonical container solid, centred at the origin, canonical orientation",
+ "method": "basin hopping over rigid-body poses, local step a quadratic penalty method with the container scale as a variable (separating-plane overlap and containment penalties, L-BFGS, penalty weight raised until overlap vanishes); clearance added with src/claim.py make_claim_fast",
+ "date": "2026-12-06",
+ "pieces": [
+  [
+   -0.07311575820005199,
+   0.008157218168621007,
+   -1.617985002298059,
+   0.3178745490795666,
+   -0.4566806337601029,
+   0.6360196812713209,
+   -0.5346751675844506
+  ],
+  [
+   1.6716336706483312,
+   1.7502805339013288,
+   1.8556944153843185,
+   0.6356366284778285,
+   0.32101234308299537,
+   0.6548503491353446,
+   -0.2531564187671756
+  ],
+  [
+   1.8007864240160565,
+   -1.658041338570461,
+   -1.7915961932626339,
+   0.7102072715139035,
+   0.2807067796558299,
+   -0.6205815291580955,
+   0.17801095756112875
+  ],
+  [
+   -1.717409691651781,
+   1.8511897427732877,
+   -1.6342581558274434,
+   0.6116777796137466,
+   0.16830519164086724,
+   -0.6128711196838376,
+   0.4710760523004828
+  ],
+  [
+   -0.6727722155950858,
+   0.61052755103538,
+   0.651041512068495,
+   0.5252792737036125,
+   -0.770316029439546,
+   -0.3176811766039054,
+   0.17255019396528065
+  ],
+  [
+   -1.8556944153747568,
+   -1.6716336739936997,
+   1.750280537221389,
+   0.45994075016552827,
+   -0.1363435089235535,
+   -0.023419060133172884,
+   -0.877106892877979
+  ],
+  [
+   1.6845185893064138,
+   0.04638931938888705,
+   0.005602195588534728,
+   0.9616576532323314,
+   0.2640958873128585,
+   0.0226623059061201,
+   0.07038707392082945
+  ],
+  [
+   -0.026417264561478658,
+   -1.7097322420618608,
+   0.009551480827812773,
+   0.611734021754222,
+   0.18780683439753837,
+   0.12524588705027226,
+   -0.7581711860516537
+  ]
+ ],
+ "title": "8 dodecahedron in a tetrahedron",
+ "found_by": "joegun",
+ "credit": "joegun",
+ "source": "https://polypack.fly.dev",
+ "polypack_problem": "polyhedra/dodintet/8",
+ "polypack_s": 10.926236942928922
+}

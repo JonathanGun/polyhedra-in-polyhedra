@@ -1,0 +1,90 @@
+{
+ "problem": "min/truncated_octahedron_in_truncated_octahedron",
+ "piece": "truncated_octahedron",
+ "container": "truncated_octahedron",
+ "n": 7,
+ "s": 2.49908,
+ "s_plus": "2.49908+",
+ "s_full": 2.4990882919243,
+ "measure": "edge length of the container divided by the edge length of the pieces",
+ "clearance": {
+  "min_pair_gap_target": 1e-07,
+  "wall_gap_target": 1e-07,
+  "min_pair_gap": 1.0000020253012833e-07,
+  "min_wall_gap": 1.0000005490340413e-07
+ },
+ "format": "[x, y, z, qw, qx, qy, qz] per piece: a copy of the canonical piece solid (src/solids.json, 50-digit coordinates in src/solids_hp.json) rotated by the scalar-first quaternion q and centred at (x, y, z); container = s_full x canonical container solid, centred at the origin, canonical orientation",
+ "method": "basin hopping over rigid-body poses, local step a quadratic penalty method with the container scale as a variable (separating-plane overlap and containment penalties, L-BFGS, penalty weight raised until overlap vanishes); clearance added with src/claim.py make_claim_fast",
+ "date": "2026-12-06",
+ "pieces": [
+  [
+   -1.0411416942899827,
+   -2.1110054850796454,
+   -0.0008200223675970567,
+   0.5012896902997143,
+   -0.49956224344231487,
+   0.4996398674175762,
+   0.49950597014754966
+  ],
+  [
+   1.0472359781640588,
+   0.002563949756316225,
+   -2.1099811699865283,
+   0.002036044463045162,
+   -0.0022026268931622833,
+   0.0069406248127234,
+   0.9999714149339085
+  ],
+  [
+   -1.784266017204776,
+   -7.799348113823547e-08,
+   -1.3957786915017794,
+   0.5000001928252013,
+   -0.49999993672286863,
+   0.4999996059601092,
+   -0.5000002644915548
+  ],
+  [
+   -1.7473969723833922,
+   -2.3534019357793867e-11,
+   1.4326493447565414,
+   3.840014965280594e-11,
+   -2.6632987789933062e-11,
+   -0.7071067812070223,
+   0.7071067811660727
+  ],
+  [
+   1.78987034052862,
+   -1.3901759753520442,
+   -1.1375458547031422e-09,
+   1.9972989087938498e-11,
+   0.7071067811676688,
+   -0.7071067812054264,
+   5.665862774886011e-11
+  ],
+  [
+   -0.002230471939387759,
+   2.0969775239528357,
+   -1.018911144534902,
+   0.0009506915507161619,
+   -0.713953193371425,
+   0.01771240375947392,
+   0.6999687168819628
+  ],
+  [
+   1.0568769000650915,
+   1.0486562006566549,
+   1.0745132144744374,
+   9.474084633649906e-12,
+   -0.7155474382961807,
+   0.017194950496238932,
+   0.6983524878062694
+  ]
+ ],
+ "title": "7 truncated octahedron in a truncated octahedron",
+ "found_by": "joegun",
+ "credit": "joegun",
+ "source": "https://polypack.fly.dev",
+ "polypack_problem": "polyhedra/tocintoc/7",
+ "polypack_s": 2.499088149228615
+}

@@ -1,0 +1,108 @@
+{
+ "problem": "min/snub_cube_in_snub_cube",
+ "piece": "snub_cube",
+ "container": "snub_cube",
+ "n": 9,
+ "s": 2.7102,
+ "s_plus": "2.71020+",
+ "s_full": 2.7102010786422,
+ "measure": "edge length of the container divided by the edge length of the pieces",
+ "clearance": {
+  "min_pair_gap_target": 1e-07,
+  "wall_gap_target": 1e-07,
+  "min_pair_gap": 1.0000020191799665e-07,
+  "min_wall_gap": 1.0000007533150779e-07
+ },
+ "format": "[x, y, z, qw, qx, qy, qz] per piece: a copy of the canonical piece solid (src/solids.json, 50-digit coordinates in src/solids_hp.json) rotated by the scalar-first quaternion q and centred at (x, y, z); container = s_full x canonical container solid, centred at the origin, canonical orientation",
+ "method": "basin hopping over rigid-body poses, local step a quadratic penalty method with the container scale as a variable (separating-plane overlap and containment penalties, L-BFGS, penalty weight raised until overlap vanishes); clearance added with src/claim.py make_claim_fast",
+ "date": "2026-12-05",
+ "pieces": [
+  [
+   1.3848781512535817,
+   0.2601306151905897,
+   1.602001009102612,
+   0.048555373102182546,
+   -0.8703962404405956,
+   -0.43044558877391736,
+   -0.23402853559952988
+  ],
+  [
+   -0.4738382647380485,
+   1.6701337721100593,
+   1.2464977975334741,
+   0.5290978584326842,
+   -0.18196249446832036,
+   -0.4221166565497759,
+   -0.7132759880102879
+  ],
+  [
+   -1.3310526609845377,
+   -0.5677988114536912,
+   1.6288691418457975,
+   0.8003262588607808,
+   -0.07052736446828016,
+   -0.4761382436400348,
+   0.35748586431137075
+  ],
+  [
+   -1.404056508097711,
+   -1.4653518261275915,
+   -0.669919442104466,
+   0.9039211505278434,
+   -0.2296244731268098,
+   -0.24261751230812664,
+   0.26708780895254475
+  ],
+  [
+   -0.06527476372315856,
+   0.1078808252287957,
+   -1.9540987554279738,
+   0.22351592764715614,
+   -0.22351592764332426,
+   0.6708506764504839,
+   -0.6708506764427564
+  ],
+  [
+   -1.8624242187230073,
+   1.0755699989008287,
+   -0.573113761602778,
+   0.27185108997788904,
+   0.8313611282574981,
+   -0.44015893528106925,
+   -0.20296741362220985
+  ],
+  [
+   1.1674835826041066,
+   1.7787857423336328,
+   -0.5751750475519896,
+   0.9127897740695443,
+   -0.06672219902063177,
+   0.13501504582057944,
+   -0.37964972529160124
+  ],
+  [
+   1.9522803510982636,
+   -0.5918768111044467,
+   -0.7176613497993647,
+   0.7074354225955324,
+   -0.003423662602800424,
+   0.706767617595742,
+   -0.001713507952080045
+  ],
+  [
+   0.5571597245143438,
+   -1.9521424276352406,
+   0.7296871257585352,
+   0.0017219693569282767,
+   0.7089411367688624,
+   -0.0009362158405779796,
+   0.7052649310140884
+  ]
+ ],
+ "title": "9 snub cube in a snub cube",
+ "found_by": "joegun",
+ "credit": "joegun",
+ "source": "https://polypack.fly.dev",
+ "polypack_problem": "polyhedra/sncinsnc/9",
+ "polypack_s": 2.7102009181731126
+}

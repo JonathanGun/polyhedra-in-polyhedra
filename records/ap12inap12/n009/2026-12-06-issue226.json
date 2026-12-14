@@ -1,0 +1,108 @@
+{
+ "problem": "min/antiprism12_in_antiprism12",
+ "piece": "antiprism12",
+ "container": "antiprism12",
+ "n": 9,
+ "s": 2.60967,
+ "s_plus": "2.60967+",
+ "s_full": 2.6096789193757,
+ "measure": "edge length of the container divided by the edge length of the pieces",
+ "clearance": {
+  "min_pair_gap_target": 1e-07,
+  "wall_gap_target": 1e-07,
+  "min_pair_gap": 1.0000020087956422e-07,
+  "min_wall_gap": 1.0000002426124865e-07
+ },
+ "format": "[x, y, z, qw, qx, qy, qz] per piece: a copy of the canonical piece solid (src/solids.json, 50-digit coordinates in src/solids_hp.json) rotated by the scalar-first quaternion q and centred at (x, y, z); container = s_full x canonical container solid, centred at the origin, canonical orientation",
+ "method": "basin hopping over rigid-body poses, local step a quadratic penalty method with the container scale as a variable (separating-plane overlap and containment penalties, L-BFGS, penalty weight raised until overlap vanishes); clearance added with src/claim.py make_claim_fast",
+ "date": "2026-12-06",
+ "pieces": [
+  [
+   -0.923164393777976,
+   2.935386323983302,
+   -0.6949949235697912,
+   0.9659258262896622,
+   1.3305836718077009e-11,
+   -3.826050782155572e-12,
+   -0.2588190451003049
+  ],
+  [
+   -2.6930448955400124,
+   -1.5548302603608117,
+   0.6949949213674438,
+   1.5806032789039627e-11,
+   -0.9914448613742943,
+   0.1305261922163759,
+   5.405327052468944e-13
+  ],
+  [
+   2.6177197402074572,
+   1.473849690282635,
+   -0.6919077828180062,
+   0.00027758950393113837,
+   -0.7933194685716275,
+   0.6088051368166939,
+   0.0006701603574409636
+  ],
+  [
+   0.9023345439292613,
+   -2.8757400990405975,
+   0.5954059613546768,
+   0.9650459731829453,
+   1.5128169243171755e-11,
+   -0.026846553952369342,
+   0.26070199881141026
+  ],
+  [
+   0.47702760017567397,
+   3.017952626097022,
+   0.2373929431959859,
+   0.7077395650958953,
+   -0.006385179191596557,
+   0.011063269644450912,
+   -0.7063579415206843
+  ],
+  [
+   -1.7447927055534784,
+   -2.4706068027885486,
+   -0.5860710539939205,
+   0.02330945202536433,
+   0.9243354646210677,
+   0.38044803889373446,
+   0.017885971931757862
+  ],
+  [
+   3.062698241742547,
+   0.2508600575230302,
+   0.43809658959661996,
+   0.009112865515749103,
+   -0.12490709750883804,
+   0.9896923363048222,
+   -0.0694568364778607
+  ],
+  [
+   2.0479418606459094,
+   -2.303244150731364,
+   -0.49904140894231186,
+   0.4958316179475864,
+   0.026298278923695555,
+   0.045549955240313314,
+   0.8668244394032368
+  ],
+  [
+   -2.8320648093321052,
+   1.1446081569584046,
+   -0.0019586174207779222,
+   0.1647629288647593,
+   -0.9737554574640414,
+   -0.1196980925652321,
+   -0.10161620425476878
+  ]
+ ],
+ "title": "9 antiprism12 in a antiprism12",
+ "found_by": "joegun",
+ "credit": "joegun",
+ "source": "https://polypack.fly.dev",
+ "polypack_problem": "polyhedra/ap12inap12/9",
+ "polypack_s": 2.609678543395374
+}

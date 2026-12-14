@@ -1,0 +1,108 @@
+{
+ "problem": "min/antiprism5_in_cube",
+ "piece": "antiprism5",
+ "container": "cube",
+ "n": 9,
+ "s": 3.06534,
+ "s_plus": "3.06534+",
+ "s_full": 3.0653419983471,
+ "measure": "edge length of the container divided by the edge length of the pieces",
+ "clearance": {
+  "min_pair_gap_target": 1e-07,
+  "wall_gap_target": 1e-07,
+  "min_pair_gap": 1.0000020075563768e-07,
+  "min_wall_gap": 1.0000000916221552e-07
+ },
+ "format": "[x, y, z, qw, qx, qy, qz] per piece: a copy of the canonical piece solid (src/solids.json, 50-digit coordinates in src/solids_hp.json) rotated by the scalar-first quaternion q and centred at (x, y, z); container = s_full x canonical container solid, centred at the origin, canonical orientation",
+ "method": "basin hopping over rigid-body poses, local step a quadratic penalty method with the container scale as a variable (separating-plane overlap and containment penalties, L-BFGS, penalty weight raised until overlap vanishes); clearance added with src/claim.py make_claim_fast",
+ "date": "2026-12-05",
+ "pieces": [
+  [
+   -0.7306493416404879,
+   -1.0393868875002357,
+   0.07122572581629846,
+   0.04335348565495143,
+   -0.09724862458250472,
+   -0.7266973609998472,
+   -0.6786561174956246
+  ],
+  [
+   -0.6712803360556199,
+   0.4222986243250469,
+   1.0977782649517327,
+   0.00019795446579633238,
+   -0.5579868363446673,
+   -0.8298285599054482,
+   -0.00593400752856437
+  ],
+  [
+   0.9854740864829358,
+   0.7260779218755901,
+   0.7557613794888021,
+   0.4544431040337283,
+   -0.5059189749997525,
+   -0.413190290796812,
+   0.6056411805042948
+  ],
+  [
+   -0.1067159394135247,
+   -0.6046466703680524,
+   -1.001609823663596,
+   0.021867303535337425,
+   0.5520090056536542,
+   0.8298789569794911,
+   0.07815878374174902
+  ],
+  [
+   1.1073454636435833,
+   -0.7181170462228909,
+   -0.11308381759225042,
+   0.4121386597149162,
+   0.5745796073377064,
+   0.41213865971310437,
+   0.5745796073390751
+  ],
+  [
+   0.9543687163797115,
+   0.7222759096415675,
+   -0.776909559155271,
+   0.6062061848007577,
+   -0.23834143060264662,
+   0.732795741989797,
+   -0.1967684539991512
+  ],
+  [
+   0.47005502654965414,
+   -0.7236538370289525,
+   1.1073454636082518,
+   1.4242014836236581e-11,
+   -0.5877852523017336,
+   -0.8090169943682193,
+   1.8800810408082147e-11
+  ],
+  [
+   -0.7236538725905395,
+   0.7769095512075733,
+   -0.6266629639843954,
+   0.04277286090149595,
+   -0.45197107896789107,
+   -0.8870431877679001,
+   -0.08394646616423852
+  ],
+  [
+   -0.32058042368957407,
+   0.17889953949545412,
+   0.23177852471692767,
+   0.014725065796968851,
+   -0.9924974503576109,
+   0.12130929222588292,
+   -0.004004883340608934
+  ]
+ ],
+ "title": "9 antiprism5 in a cube",
+ "found_by": "joegun",
+ "credit": "joegun",
+ "source": "https://polypack.fly.dev",
+ "polypack_problem": "polyhedra/ap5incub/9",
+ "polypack_s": 3.0653415239450035
+}

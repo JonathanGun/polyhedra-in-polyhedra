@@ -1,0 +1,90 @@
+{
+ "problem": "min/truncated_icosidodecahedron_in_truncated_icosidodecahedron",
+ "piece": "truncated_icosidodecahedron",
+ "container": "truncated_icosidodecahedron",
+ "n": 7,
+ "s": 2.535,
+ "s_plus": "2.53500+",
+ "s_full": 2.5350043679243,
+ "measure": "edge length of the container divided by the edge length of the pieces",
+ "clearance": {
+  "min_pair_gap_target": 1e-07,
+  "wall_gap_target": 1e-07,
+  "min_pair_gap": 1.0000020696692313e-07,
+  "min_wall_gap": 1.0000019123879156e-07
+ },
+ "format": "[x, y, z, qw, qx, qy, qz] per piece: a copy of the canonical piece solid (src/solids.json, 50-digit coordinates in src/solids_hp.json) rotated by the scalar-first quaternion q and centred at (x, y, z); container = s_full x canonical container solid, centred at the origin, canonical orientation",
+ "method": "basin hopping over rigid-body poses, local step a quadratic penalty method with the container scale as a variable (separating-plane overlap and containment penalties, L-BFGS, penalty weight raised until overlap vanishes); clearance added with src/claim.py make_claim_fast",
+ "date": "2026-12-06",
+ "pieces": [
+  [
+   3.805001188510463,
+   3.09480781236988,
+   -3.247958482299838,
+   0.10159991484838088,
+   -0.4393328841600586,
+   -0.8925168741903478,
+   -0.008814957963458676
+  ],
+  [
+   -1.6021887387848963,
+   -4.238688490200677,
+   3.1883917851768735,
+   0.41945985505077693,
+   -0.8505014322847815,
+   0.2779800674744316,
+   -0.1530615097574404
+  ],
+  [
+   5.059130996489082,
+   -0.7190292378664108,
+   2.735670174972066,
+   0.10130503599452824,
+   0.2882999970780789,
+   0.9390010735826402,
+   0.15778905278116168
+  ],
+  [
+   -0.7845488772755761,
+   2.688277129942608,
+   5.07243227534719,
+   0.33854354348031024,
+   -0.938547691404264,
+   0.013837932388098462,
+   -0.06576482155943295
+  ],
+  [
+   -4.398111220252661,
+   -2.1058002833044225,
+   -3.0681493476180357,
+   0.6337458383158303,
+   -0.18520185343983536,
+   0.7275064087610621,
+   0.18655002308066848
+  ],
+  [
+   2.772292979933599,
+   -4.067010526904037,
+   -2.8725397492618363,
+   0.7842230612061967,
+   -0.1744453538527994,
+   0.21305069713062327,
+   -0.5560327411616235
+  ],
+  [
+   -2.918902589678284,
+   4.790509812908734,
+   -1.5123792659315163,
+   0.05277235337786535,
+   -0.4353836254137463,
+   -0.69926340087095,
+   -0.5645235811221155
+  ]
+ ],
+ "title": "7 truncated icosidodecahedron in a truncated icosidodecahedron",
+ "found_by": "joegun",
+ "credit": "joegun",
+ "source": "https://polypack.fly.dev",
+ "polypack_problem": "polyhedra/tidintid/7",
+ "polypack_s": 2.535004314185475
+}

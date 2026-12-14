@@ -1,0 +1,81 @@
+{
+ "problem": "min/prism5_l2_in_cube",
+ "piece": "prism5_l2",
+ "container": "cube",
+ "n": 6,
+ "s": 3.45816,
+ "s_plus": "3.45816+",
+ "s_full": 3.4581618597918,
+ "measure": "linear size of the container divided by the linear size of the pieces (same canonical solid)",
+ "clearance": {
+  "min_pair_gap_target": 1e-07,
+  "wall_gap_target": 1e-07,
+  "min_pair_gap": 1.0000020185259389e-07,
+  "min_wall_gap": 1.0000003491938969e-07
+ },
+ "format": "[x, y, z, qw, qx, qy, qz] per piece: a copy of the canonical piece solid (src/solids.json, 50-digit coordinates in src/solids_hp.json) rotated by the scalar-first quaternion q and centred at (x, y, z); container = s_full x canonical container solid, centred at the origin, canonical orientation",
+ "method": "basin hopping over rigid-body poses, local step a quadratic penalty method with the container scale as a variable (separating-plane overlap and containment penalties, L-BFGS, penalty weight raised until overlap vanishes); clearance added with src/claim.py make_claim_fast",
+ "date": "2026-12-05",
+ "pieces": [
+  [
+   1.040889869655437,
+   -6.122753320617118e-09,
+   -0.7290808140598597,
+   7.482367575495371e-13,
+   -0.9510565162951536,
+   0.30901699437494734,
+   -2.3020985264354944e-12
+  ],
+  [
+   0.7290808140590063,
+   -0.9200638355164334,
+   1.0408898696519233,
+   0.7071067811874169,
+   -3.671399540980005e-12,
+   0.7071067811856782,
+   -4.6538217021439486e-12
+  ],
+  [
+   -0.7290808140589349,
+   0.9200638232708778,
+   -1.0408898696356501,
+   0.6724985119633292,
+   -0.21850801222765834,
+   0.6724985119619991,
+   -0.21850801222912306
+  ],
+  [
+   -0.7290808140589348,
+   -0.9200638355163838,
+   -1.0408898696356506,
+   0.21850801222063257,
+   0.6724985119662155,
+   -0.21850801222022956,
+   -0.6724985119642852
+  ],
+  [
+   0.7290808140590063,
+   0.9200638232709273,
+   1.0408898696519235,
+   0.2185080122291077,
+   -0.6724985119619935,
+   0.21850801222763128,
+   -0.6724985119633485
+  ],
+  [
+   -1.0408898696553603,
+   -6.122752408668476e-09,
+   0.7290808140761029,
+   2.3383633473313975e-12,
+   0.3090169943749474,
+   0.9510565162951536,
+   7.601081452931585e-13
+  ]
+ ],
+ "title": "6 prism5 l2 in a cube",
+ "found_by": "joegun",
+ "credit": "joegun",
+ "source": "https://polypack.fly.dev",
+ "polypack_problem": "polyhedra/pr5l2incub/6",
+ "polypack_s": 3.458161554303069
+}

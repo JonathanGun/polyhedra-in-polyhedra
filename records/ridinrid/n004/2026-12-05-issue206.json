@@ -1,0 +1,63 @@
+{
+ "problem": "min/rhombicosidodecahedron_in_rhombicosidodecahedron",
+ "piece": "rhombicosidodecahedron",
+ "container": "rhombicosidodecahedron",
+ "n": 4,
+ "s": 2.18098,
+ "s_plus": "2.18098+",
+ "s_full": 2.1809854104683,
+ "measure": "edge length of the container divided by the edge length of the pieces",
+ "clearance": {
+  "min_pair_gap_target": 1e-07,
+  "wall_gap_target": 1e-07,
+  "min_pair_gap": 3.286168912747639e-07,
+  "min_wall_gap": 1.0000003314303285e-07
+ },
+ "format": "[x, y, z, qw, qx, qy, qz] per piece: a copy of the canonical piece solid (src/solids.json, 50-digit coordinates in src/solids_hp.json) rotated by the scalar-first quaternion q and centred at (x, y, z); container = s_full x canonical container solid, centred at the origin, canonical orientation",
+ "method": "basin hopping over rigid-body poses, local step a quadratic penalty method with the container scale as a variable (separating-plane overlap and containment penalties, L-BFGS, penalty weight raised until overlap vanishes); clearance added with src/claim.py make_claim_fast",
+ "date": "2026-12-05",
+ "pieces": [
+  [
+   -0.8370954230581675,
+   -2.407172764384186,
+   -0.1472013021083512,
+   0.6068926237006115,
+   0.543391873032693,
+   0.3771452898784881,
+   -0.44064503394714544
+  ],
+  [
+   -1.5772800042291406,
+   1.3949499982668108,
+   1.4872274876151865,
+   0.1086552824178105,
+   -0.8138684738449931,
+   -0.15772914203837285,
+   0.5485742015769303
+  ],
+  [
+   0.03462087244414758,
+   1.067670831403874,
+   -2.3189981180603834,
+   0.3378110666505998,
+   0.18283253058769117,
+   0.8150230859930235,
+   0.4338125382071082
+  ],
+  [
+   2.4071391678787157,
+   0.06504269096716929,
+   0.9136297690808494,
+   0.81448162665541,
+   0.11315675335602701,
+   0.5460646255304605,
+   0.16008951794217685
+  ]
+ ],
+ "title": "4 rhombicosidodecahedron in a rhombicosidodecahedron",
+ "found_by": "joegun",
+ "credit": "joegun",
+ "source": "https://polypack.fly.dev",
+ "polypack_problem": "polyhedra/ridinrid/4",
+ "polypack_s": 2.1809853779595265
+}

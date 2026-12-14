@@ -1,0 +1,126 @@
+{
+ "problem": "min/rhombicosidodecahedron_in_rhombicosidodecahedron",
+ "piece": "rhombicosidodecahedron",
+ "container": "rhombicosidodecahedron",
+ "n": 11,
+ "s": 2.84046,
+ "s_plus": "2.84046+",
+ "s_full": 2.840465936742,
+ "measure": "edge length of the container divided by the edge length of the pieces",
+ "clearance": {
+  "min_pair_gap_target": 1e-07,
+  "wall_gap_target": 1e-07,
+  "min_pair_gap": 1.0000020436678096e-07,
+  "min_wall_gap": 1.0000008909827329e-07
+ },
+ "format": "[x, y, z, qw, qx, qy, qz] per piece: a copy of the canonical piece solid (src/solids.json, 50-digit coordinates in src/solids_hp.json) rotated by the scalar-first quaternion q and centred at (x, y, z); container = s_full x canonical container solid, centred at the origin, canonical orientation",
+ "method": "basin hopping over rigid-body poses, local step a quadratic penalty method with the container scale as a variable (separating-plane overlap and containment penalties, L-BFGS, penalty weight raised until overlap vanishes); clearance added with src/claim.py make_claim_fast",
+ "date": "2026-12-05",
+ "pieces": [
+  [
+   2.3833735770905755,
+   1.7899291589831763,
+   -2.7198263249247434,
+   0.5791485114772946,
+   -0.485506135943784,
+   0.254321545054488,
+   0.6034826802284122
+  ],
+  [
+   0.6039830833403182,
+   1.0329634891751682,
+   3.8437538750305253,
+   0.6890161713167541,
+   0.052128197681338424,
+   -0.6914280271611313,
+   -0.21087116902640496
+  ],
+  [
+   2.757825134499296,
+   -2.356463738284207,
+   -1.7410897115835018,
+   0.655087320913529,
+   -0.1269045341140056,
+   -0.6097966608601466,
+   0.42767262433251185
+  ],
+  [
+   1.7380772408644647,
+   -2.686377439997782,
+   2.435827637923462,
+   0.48737390792004515,
+   0.09747587569227882,
+   -0.8113019071086611,
+   -0.30782193401155855
+  ],
+  [
+   -2.3828574148424413,
+   -1.7384997868843408,
+   2.7516219117297984,
+   0.38896563328154893,
+   0.009782706529472378,
+   0.06640467501352641,
+   0.9188038168810522
+  ],
+  [
+   -2.758335144719414,
+   2.373462747311917,
+   1.7499907658910574,
+   0.9597393107332682,
+   0.14218782061310417,
+   0.2265804524323652,
+   -0.08569934467702624
+  ],
+  [
+   -0.609563574426324,
+   -1.082913226171294,
+   -3.8316862631659583,
+   0.27837692308211565,
+   -0.8700952743632974,
+   0.3419983921587352,
+   -0.22017629751367884
+  ],
+  [
+   1.0696250738817916,
+   3.83442130544376,
+   0.6186889444162711,
+   0.3948967514198519,
+   -0.21541634587276398,
+   -0.4387889629220451,
+   -0.7778924087987166
+  ],
+  [
+   -1.7640780953508737,
+   2.7337372552855443,
+   -2.385741350500421,
+   0.697589786974167,
+   -0.08595409572378084,
+   -0.32181236018252674,
+   -0.6343636081707361
+  ],
+  [
+   -1.0698091015711721,
+   -3.812390670684677,
+   -0.6467090056260105,
+   0.5533636143627251,
+   0.8046944286478301,
+   0.21490081511071682,
+   0.00855724647962388
+  ],
+  [
+   -3.846000000643084,
+   -0.5837825876951123,
+   -1.068961809245612,
+   0.14582031193011294,
+   -0.37372397820290243,
+   0.1595379413781663,
+   -0.9020058037538439
+  ]
+ ],
+ "title": "11 rhombicosidodecahedron in a rhombicosidodecahedron",
+ "found_by": "joegun",
+ "credit": "joegun",
+ "source": "https://polypack.fly.dev",
+ "polypack_problem": "polyhedra/ridinrid/11",
+ "polypack_s": 2.8404658455159497
+}

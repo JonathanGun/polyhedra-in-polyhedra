@@ -1,0 +1,54 @@
+{
+ "problem": "min/disdyakis_dodecahedron_in_disdyakis_dodecahedron",
+ "piece": "disdyakis_dodecahedron",
+ "container": "disdyakis_dodecahedron",
+ "n": 3,
+ "s": 2.08442,
+ "s_plus": "2.08442+",
+ "s_full": 2.0844235112473,
+ "measure": "linear size of the container divided by the linear size of the pieces (same canonical solid)",
+ "clearance": {
+  "min_pair_gap_target": 1e-07,
+  "wall_gap_target": 1e-07,
+  "min_pair_gap": 1.0000018840178672e-07,
+  "min_wall_gap": 1.0000007044652648e-07
+ },
+ "format": "[x, y, z, qw, qx, qy, qz] per piece: a copy of the canonical piece solid (src/solids.json, 50-digit coordinates in src/solids_hp.json) rotated by the scalar-first quaternion q and centred at (x, y, z); container = s_full x canonical container solid, centred at the origin, canonical orientation",
+ "method": "basin hopping over rigid-body poses, local step a quadratic penalty method with the container scale as a variable (separating-plane overlap and containment penalties, L-BFGS, penalty weight raised until overlap vanishes); clearance added with src/claim.py make_claim_fast",
+ "date": "2026-12-06",
+ "pieces": [
+  [
+   -2.106927803780852,
+   -0.8893678066013296,
+   0.8900077694394907,
+   0.0006246683164891957,
+   -0.4086172448532223,
+   -0.40800990049541247,
+   -0.8164309389628617
+  ],
+  [
+   2.113383738647894,
+   -0.9530307982685999,
+   -0.6942671695532641,
+   0.6224086805284432,
+   -0.39220266412972726,
+   0.05770610673886034,
+   0.6748736992189206
+  ],
+  [
+   -0.00014208794574929243,
+   2.901147070736816,
+   1.191814047212982e-05,
+   0.7071090393787761,
+   2.8191996490419452e-05,
+   0.7071045218508252,
+   -2.8498277491597534e-05
+  ]
+ ],
+ "title": "3 disdyakis dodecahedron in a disdyakis dodecahedron",
+ "found_by": "joegun",
+ "credit": "joegun",
+ "source": "https://polypack.fly.dev",
+ "polypack_problem": "polyhedra/ddoinddo/3",
+ "polypack_s": 2.084423786389536
+}

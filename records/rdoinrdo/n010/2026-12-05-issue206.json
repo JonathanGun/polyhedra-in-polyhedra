@@ -1,0 +1,117 @@
+{
+ "problem": "min/rhombic_dodecahedron_in_rhombic_dodecahedron",
+ "piece": "rhombic_dodecahedron",
+ "container": "rhombic_dodecahedron",
+ "n": 10,
+ "s": 2.72887,
+ "s_plus": "2.72887+",
+ "s_full": 2.72887230035,
+ "measure": "linear size of the container divided by the linear size of the pieces (same canonical solid)",
+ "clearance": {
+  "min_pair_gap_target": 1e-07,
+  "wall_gap_target": 1e-07,
+  "min_pair_gap": 1.0000020116466245e-07,
+  "min_wall_gap": 1.0000001759991051e-07
+ },
+ "format": "[x, y, z, qw, qx, qy, qz] per piece: a copy of the canonical piece solid (src/solids.json, 50-digit coordinates in src/solids_hp.json) rotated by the scalar-first quaternion q and centred at (x, y, z); container = s_full x canonical container solid, centred at the origin, canonical orientation",
+ "method": "basin hopping over rigid-body poses, local step a quadratic penalty method with the container scale as a variable (separating-plane overlap and containment penalties, L-BFGS, penalty weight raised until overlap vanishes); clearance added with src/claim.py make_claim_fast",
+ "date": "2026-12-05",
+ "pieces": [
+  [
+   0.7021036626499286,
+   0.6677980984906184,
+   1.0019032728032713,
+   0.8422576297828681,
+   -0.23706808736531954,
+   0.41293197460472575,
+   0.25276073938516724
+  ],
+  [
+   -0.5462303730970249,
+   -1.2875154692655648,
+   -0.2586556594334229,
+   0.9999999999999998,
+   -1.4712662337728077e-08,
+   -1.7686003391584067e-08,
+   1.5179420296148928e-09
+  ],
+  [
+   -0.5565229146542426,
+   0.09854758735362952,
+   -1.27665468646638,
+   0.7074922208846464,
+   0.0007862179647914423,
+   0.0006237503740646245,
+   -0.7067204186837206
+  ],
+  [
+   -0.6251775138519904,
+   -0.17932579886033118,
+   1.2085683259801359,
+   0.9999999999999998,
+   1.626092758325415e-08,
+   4.6297100707399435e-09,
+   -1.2419695777437695e-08
+  ],
+  [
+   0.7338183832618648,
+   -0.733818403131592,
+   -1.099927437482622,
+   0.5000000000917703,
+   0.49999999743304163,
+   0.5000000003578788,
+   0.5000000021173094
+  ],
+  [
+   1.8337458467298127,
+   -1.8951055351058975e-09,
+   2.6310449794495327e-09,
+   1.0,
+   -5.775673001730757e-10,
+   1.1807563360696699e-11,
+   -3.525747725671212e-10
+  ],
+  [
+   0.7020643066173476,
+   -1.0021062122502227,
+   0.6675981562870135,
+   0.010947303397343355,
+   -0.8875514885173769,
+   0.30355746295045016,
+   -0.3463890565043898
+  ],
+  [
+   -1.6257164518799587,
+   -0.05100392858667372,
+   -0.06012130434087075,
+   0.531824929184642,
+   0.4450987552167654,
+   0.7163505180044178,
+   0.0767546621192412
+  ],
+  [
+   -0.6160601437144171,
+   1.2176856992817806,
+   0.16998895485711848,
+   0.7071067768022866,
+   0.7071067855708085,
+   -6.314886471358401e-09,
+   4.590597787230463e-09
+  ],
+  [
+   0.7038927878174311,
+   0.9920193512258638,
+   -0.6776691802284824,
+   0.4328943171892937,
+   -0.7593357106897953,
+   0.4732537013362767,
+   -0.10973934020192162
+  ]
+ ],
+ "title": "10 rhombic dodecahedron in a rhombic dodecahedron",
+ "found_by": "joegun",
+ "credit": "joegun",
+ "source": "https://polypack.fly.dev",
+ "polypack_problem": "polyhedra/rdoinrdo/10",
+ "polypack_s": 2.7288720561926523
+}

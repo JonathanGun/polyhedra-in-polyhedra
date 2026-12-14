@@ -1,0 +1,99 @@
+{
+ "problem": "min/truncated_icosahedron_in_truncated_icosahedron",
+ "piece": "truncated_icosahedron",
+ "container": "truncated_icosahedron",
+ "n": 8,
+ "s": 2.59872,
+ "s_plus": "2.59872+",
+ "s_full": 2.5987210816956,
+ "measure": "edge length of the container divided by the edge length of the pieces",
+ "clearance": {
+  "min_pair_gap_target": 1e-07,
+  "wall_gap_target": 1e-07,
+  "min_pair_gap": 1.0000020486742818e-07,
+  "min_wall_gap": 1.0000006422927754e-07
+ },
+ "format": "[x, y, z, qw, qx, qy, qz] per piece: a copy of the canonical piece solid (src/solids.json, 50-digit coordinates in src/solids_hp.json) rotated by the scalar-first quaternion q and centred at (x, y, z); container = s_full x canonical container solid, centred at the origin, canonical orientation",
+ "method": "basin hopping over rigid-body poses, local step a quadratic penalty method with the container scale as a variable (separating-plane overlap and containment penalties, L-BFGS, penalty weight raised until overlap vanishes); clearance added with src/claim.py make_claim_fast",
+ "date": "2026-12-06",
+ "pieces": [
+  [
+   2.2947540998461027,
+   2.9559734062933356,
+   0.24943271005219375,
+   6.062462304932109e-12,
+   -0.48900091793362077,
+   0.3022191878174981,
+   0.8182552564909119
+  ],
+  [
+   -0.0017924991907118434,
+   0.9296129911700182,
+   3.7996769334796534,
+   0.5000338313847692,
+   0.49985678050427484,
+   -0.500143159144838,
+   0.4999661856717821
+  ],
+  [
+   -2.520529212062896,
+   2.81643671310467,
+   0.35111416299968967,
+   0.30887378897688306,
+   0.00028637577431014054,
+   -0.49994527876050215,
+   -0.8091054435097218
+  ],
+  [
+   -0.10235071788338586,
+   1.4517683269666195,
+   -3.547683117032382,
+   0.06456987782598149,
+   -0.7049714873949692,
+   -0.06867001077033576,
+   0.7029440678023144
+  ],
+  [
+   -0.8561857523696393,
+   -3.176544090982934,
+   1.8421360914500409,
+   0.0001094097592131441,
+   0.8090378752552105,
+   -0.5000546959034001,
+   0.30887376958394713
+  ],
+  [
+   -3.3860635811977953,
+   -1.2928991869540964,
+   -1.5988535786379179,
+   0.00017698998414649307,
+   -0.9999999783546434,
+   -0.00010938582377451553,
+   -2.6937528888807183e-12
+  ],
+  [
+   3.335189049937742,
+   -1.385740778946852,
+   1.5537604216627672,
+   0.49260019120482856,
+   0.007501528920229619,
+   -0.8147111729118586,
+   0.3058340782538942
+  ],
+  [
+   0.9668241231323366,
+   -2.995272740683084,
+   -2.3157795418145906,
+   0.9999999457229353,
+   -9.591289005534639e-05,
+   0.0001908677196196709,
+   0.00025084727978192485
+  ]
+ ],
+ "title": "8 truncated icosahedron in a truncated icosahedron",
+ "found_by": "joegun",
+ "credit": "joegun",
+ "source": "https://polypack.fly.dev",
+ "polypack_problem": "polyhedra/ticintic/8",
+ "polypack_s": 2.598721002319239
+}

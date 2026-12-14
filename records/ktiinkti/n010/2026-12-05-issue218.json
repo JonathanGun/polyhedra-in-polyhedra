@@ -1,0 +1,117 @@
+{
+ "problem": "min/triakis_icosahedron_in_triakis_icosahedron",
+ "piece": "triakis_icosahedron",
+ "container": "triakis_icosahedron",
+ "n": 10,
+ "s": 2.61802,
+ "s_plus": "2.61802+",
+ "s_full": 2.6180275566057,
+ "measure": "linear size of the container divided by the linear size of the pieces (same canonical solid)",
+ "clearance": {
+  "min_pair_gap_target": 1e-07,
+  "wall_gap_target": 1e-07,
+  "min_pair_gap": 1.4174690869013386e-06,
+  "min_wall_gap": 1.0000008199284594e-07
+ },
+ "format": "[x, y, z, qw, qx, qy, qz] per piece: a copy of the canonical piece solid (src/solids.json, 50-digit coordinates in src/solids_hp.json) rotated by the scalar-first quaternion q and centred at (x, y, z); container = s_full x canonical container solid, centred at the origin, canonical orientation",
+ "method": "basin hopping over rigid-body poses, local step a quadratic penalty method with the container scale as a variable (separating-plane overlap and containment penalties, L-BFGS, penalty weight raised until overlap vanishes); clearance added with src/claim.py make_claim_fast",
+ "date": "2026-12-06",
+ "pieces": [
+  [
+   0.07150756389125727,
+   -4.722007154909476,
+   -2.804813586218742,
+   0.4998636467530576,
+   0.5001117015891359,
+   0.5002682521513295,
+   0.4997562370574353
+  ],
+  [
+   2.927016976614034,
+   -0.0015363931742149234,
+   -4.734822126398411,
+   8.593197831294914e-06,
+   0.30899818758482156,
+   0.49998590647767926,
+   -0.8090328876622668
+  ],
+  [
+   2.9185371143434873,
+   -0.13626242611946165,
+   4.635803177159527,
+   0.8090418012222712,
+   0.5000372021777353,
+   0.30889169852220494,
+   0.00028088672625302765
+  ],
+  [
+   -2.9204748376331437,
+   -0.0034210726184031094,
+   4.735447938128979,
+   7.995880555698685e-06,
+   0.8090237855364646,
+   0.30900075753689693,
+   -0.49999904621302876
+  ],
+  [
+   -4.736028085992666,
+   2.926917401186589,
+   -6.017647723728237e-05,
+   0.8090096545337778,
+   0.3090279523576044,
+   -1.1008435524018695e-05,
+   0.5000051033855737
+  ],
+  [
+   -2.926887636102284,
+   -0.00041568253738898564,
+   -4.735825080873046,
+   0.5000184366843826,
+   7.719174367017034e-08,
+   -0.3090013826045789,
+   -0.809011562664069
+  ],
+  [
+   -4.735235178945396,
+   -2.927306673614794,
+   0.0004219067038900068,
+   0.8090107474690386,
+   -0.30901324521513135,
+   -5.808793737928895e-05,
+   0.5000124212327052
+  ],
+  [
+   0.0002052201787136874,
+   4.735715271586007,
+   -2.9271475344930913,
+   0.8090133690197794,
+   0.5000003515403958,
+   -0.3090259162838235,
+   1.6483035532008652e-05
+  ],
+  [
+   2.269759519973784e-06,
+   4.736041052762942,
+   2.9270193505033544,
+   0.30901436623134493,
+   0.5000071313922095,
+   -6.689882376698794e-06,
+   -0.8090135907231839
+  ],
+  [
+   4.735413176864979,
+   2.9219867588522614,
+   0.003170413415553551,
+   0.3090221423606848,
+   -9.946688081395795e-06,
+   0.8090083678355886,
+   -0.5000107760877491
+  ]
+ ],
+ "title": "10 triakis icosahedron in a triakis icosahedron",
+ "found_by": "joegun",
+ "credit": "joegun",
+ "source": "https://polypack.fly.dev",
+ "polypack_problem": "polyhedra/ktiinkti/10",
+ "polypack_s": 2.618027512823249
+}

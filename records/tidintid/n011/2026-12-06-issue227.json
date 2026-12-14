@@ -1,0 +1,126 @@
+{
+ "problem": "min/truncated_icosidodecahedron_in_truncated_icosidodecahedron",
+ "piece": "truncated_icosidodecahedron",
+ "container": "truncated_icosidodecahedron",
+ "n": 11,
+ "s": 2.80274,
+ "s_plus": "2.80274+",
+ "s_full": 2.8027481918825,
+ "measure": "edge length of the container divided by the edge length of the pieces",
+ "clearance": {
+  "min_pair_gap_target": 1e-07,
+  "wall_gap_target": 1e-07,
+  "min_pair_gap": 1.0000020632225977e-07,
+  "min_wall_gap": 1.0000013261901586e-07
+ },
+ "format": "[x, y, z, qw, qx, qy, qz] per piece: a copy of the canonical piece solid (src/solids.json, 50-digit coordinates in src/solids_hp.json) rotated by the scalar-first quaternion q and centred at (x, y, z); container = s_full x canonical container solid, centred at the origin, canonical orientation",
+ "method": "basin hopping over rigid-body poses, local step a quadratic penalty method with the container scale as a variable (separating-plane overlap and containment penalties, L-BFGS, penalty weight raised until overlap vanishes); clearance added with src/claim.py make_claim_fast",
+ "date": "2026-12-06",
+ "pieces": [
+  [
+   3.494831974693766,
+   5.509807693753036,
+   -2.258546139660711,
+   0.6787175556482067,
+   -0.17551935066624355,
+   0.1608737627559134,
+   0.6947338120844399
+  ],
+  [
+   -2.4401770068479367,
+   3.456843695230356,
+   -5.400987768781812,
+   0.31749969747544476,
+   0.40541420886365137,
+   -0.8296082735979046,
+   -0.21583181816489697
+  ],
+  [
+   -3.0909898711830017,
+   0.4007933632490811,
+   5.381932027110222,
+   0.8090136386517295,
+   -3.553079848708541e-08,
+   -0.4999981346715162,
+   -0.30902879768800195
+  ],
+  [
+   3.2583625023583607,
+   3.841959192263731,
+   4.675842539736945,
+   0.30683138309249863,
+   0.7404572123666675,
+   -0.473700118156484,
+   -0.36494632079562234
+  ],
+  [
+   6.891138792411963,
+   -0.09384418015922358,
+   0.2220874920262043,
+   0.8898420060106945,
+   -0.05877848417905771,
+   0.4524396217297151,
+   0.0049681813118561844
+  ],
+  [
+   -2.511711034513974,
+   -3.5065762144916444,
+   -5.197728627371511,
+   0.4237007295408106,
+   -0.5227261331455543,
+   -0.2653761118519108,
+   0.690514736100283
+  ],
+  [
+   -3.376179552041454,
+   -5.666499493702407,
+   1.9519642854722044,
+   0.0024428770367111705,
+   0.014494159817268851,
+   -0.858079421899973,
+   -0.5133065920040217
+  ],
+  [
+   -6.786766323864282,
+   0.2764139356390384,
+   -0.7699140744105453,
+   0.9130854911879552,
+   -0.01190938462158318,
+   0.40742834642291453,
+   -0.011627332930450738
+  ],
+  [
+   2.9339905296251385,
+   -6.0132310297813,
+   -1.305887793323928,
+   0.09597176095214525,
+   -0.635469366035102,
+   0.7653660184149119,
+   0.03439424059918527
+  ],
+  [
+   3.0059817073711126,
+   -3.435673805156512,
+   5.0758359505643735,
+   0.04351054071356526,
+   0.8769841466316789,
+   0.44873541660546096,
+   0.16625933142967544
+  ],
+  [
+   -2.7999321818498313,
+   6.170420697544143,
+   1.007883633497442,
+   0.7693332246978316,
+   0.4464995281755701,
+   0.2524358098441823,
+   -0.38084212296349385
+  ]
+ ],
+ "title": "11 truncated icosidodecahedron in a truncated icosidodecahedron",
+ "found_by": "joegun",
+ "credit": "joegun",
+ "source": "https://polypack.fly.dev",
+ "polypack_problem": "polyhedra/tidintid/11",
+ "polypack_s": 2.8027481363495674
+}

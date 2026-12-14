@@ -1,0 +1,72 @@
+{
+ "problem": "min/prism5_in_cube",
+ "piece": "prism5",
+ "container": "cube",
+ "n": 5,
+ "s": 2.53884,
+ "s_plus": "2.53884+",
+ "s_full": 2.5388421276059,
+ "measure": "edge length of the container divided by the edge length of the pieces",
+ "clearance": {
+  "min_pair_gap_target": 1e-07,
+  "wall_gap_target": 1e-07,
+  "min_pair_gap": 1.0000020123079878e-07,
+  "min_wall_gap": 1.0000000472132342e-07
+ },
+ "format": "[x, y, z, qw, qx, qy, qz] per piece: a copy of the canonical piece solid (src/solids.json, 50-digit coordinates in src/solids_hp.json) rotated by the scalar-first quaternion q and centred at (x, y, z); container = s_full x canonical container solid, centred at the origin, canonical orientation",
+ "method": "basin hopping over rigid-body poses, local step a quadratic penalty method with the container scale as a variable (separating-plane overlap and containment penalties, L-BFGS, penalty weight raised until overlap vanishes); clearance added with src/claim.py make_claim_fast",
+ "date": "2026-12-05",
+ "pieces": [
+  [
+   -0.4582480518743465,
+   0.7693162101383606,
+   -0.41877012594667745,
+   0.630032356389685,
+   -0.6300411541660713,
+   -0.32101112760516737,
+   -0.32102839424699625
+  ],
+  [
+   0.40167576109205816,
+   -0.769420934288222,
+   0.4187700964424257,
+   0.6984011233313042,
+   0.6984011233358465,
+   -0.11061587104769594,
+   0.11061587103648257
+  ],
+  [
+   -0.41877012594551544,
+   0.4506389785711554,
+   0.7694209342867953,
+   8.242166083011628e-13,
+   -0.5877852522874684,
+   0.8090169943785837,
+   9.376747418977884e-12
+  ],
+  [
+   0.7694209342887268,
+   0.41877012594513974,
+   0.43413828236406393,
+   0.3210197609578629,
+   -0.6300367553361197,
+   0.321019760968607,
+   -0.6300367553307898
+  ],
+  [
+   0.4175816141588612,
+   -0.42163518093324825,
+   -0.7694209637917225,
+   6.8978403204595295e-12,
+   -0.9986326505264208,
+   0.05227646987484399,
+   -2.554793948064968e-13
+  ]
+ ],
+ "title": "5 prism5 in a cube",
+ "found_by": "joegun",
+ "credit": "joegun",
+ "source": "https://polypack.fly.dev",
+ "polypack_problem": "polyhedra/pr5incub/5",
+ "polypack_s": 2.538841768630778
+}

@@ -1,0 +1,63 @@
+{
+ "problem": "min/antiprism6_in_cube",
+ "piece": "antiprism6",
+ "container": "cube",
+ "n": 4,
+ "s": 2.76296,
+ "s_plus": "2.76296+",
+ "s_full": 2.7629627023192,
+ "measure": "edge length of the container divided by the edge length of the pieces",
+ "clearance": {
+  "min_pair_gap_target": 1e-07,
+  "wall_gap_target": 1e-07,
+  "min_pair_gap": 1.0000020147775818e-07,
+  "min_wall_gap": 1.0000000627563566e-07
+ },
+ "format": "[x, y, z, qw, qx, qy, qz] per piece: a copy of the canonical piece solid (src/solids.json, 50-digit coordinates in src/solids_hp.json) rotated by the scalar-first quaternion q and centred at (x, y, z); container = s_full x canonical container solid, centred at the origin, canonical orientation",
+ "method": "basin hopping over rigid-body poses, local step a quadratic penalty method with the container scale as a variable (separating-plane overlap and containment penalties, L-BFGS, penalty weight raised until overlap vanishes); clearance added with src/claim.py make_claim_fast",
+ "date": "2026-12-06",
+ "pieces": [
+  [
+   -0.40472451436320805,
+   -0.9213209338707301,
+   -0.41802107379541265,
+   0.2525472080637511,
+   -0.24825631948455681,
+   0.6479872380848932,
+   0.6743153912037735
+  ],
+  [
+   0.921320933858257,
+   -0.4047245143614771,
+   0.4180211397521198,
+   0.4577006549232601,
+   -0.5389898983582935,
+   0.4370452497691763,
+   -0.5558699934379745
+  ],
+  [
+   0.40472451436322615,
+   0.921320933872001,
+   -0.41802107379517595,
+   0.45770065491236,
+   0.4370452497670572,
+   0.5389898983671796,
+   -0.5558699934399991
+  ],
+  [
+   -0.9213209338592928,
+   0.4047245143611893,
+   0.41802113975187843,
+   0.5558699934384701,
+   -0.43704524976908127,
+   -0.5389898983585938,
+   0.45770065492239503
+  ]
+ ],
+ "title": "4 antiprism6 in a cube",
+ "found_by": "joegun",
+ "credit": "joegun",
+ "source": "https://polypack.fly.dev",
+ "polypack_problem": "polyhedra/ap6incub/4",
+ "polypack_s": 2.7629623821222453
+}

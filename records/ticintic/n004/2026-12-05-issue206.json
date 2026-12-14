@@ -1,0 +1,63 @@
+{
+ "problem": "min/truncated_icosahedron_in_truncated_icosahedron",
+ "piece": "truncated_icosahedron",
+ "container": "truncated_icosahedron",
+ "n": 4,
+ "s": 2.19386,
+ "s_plus": "2.19386+",
+ "s_full": 2.1938697779459,
+ "measure": "edge length of the container divided by the edge length of the pieces",
+ "clearance": {
+  "min_pair_gap_target": 1e-07,
+  "wall_gap_target": 1e-07,
+  "min_pair_gap": 1.000002049854215e-07,
+  "min_wall_gap": 1.0000016192890371e-07
+ },
+ "format": "[x, y, z, qw, qx, qy, qz] per piece: a copy of the canonical piece solid (src/solids.json, 50-digit coordinates in src/solids_hp.json) rotated by the scalar-first quaternion q and centred at (x, y, z); container = s_full x canonical container solid, centred at the origin, canonical orientation",
+ "method": "basin hopping over rigid-body poses, local step a quadratic penalty method with the container scale as a variable (separating-plane overlap and containment penalties, L-BFGS, penalty weight raised until overlap vanishes); clearance added with src/claim.py make_claim_fast",
+ "date": "2026-12-05",
+ "pieces": [
+  [
+   1.5439755457013604,
+   2.3122525151680584,
+   0.8321235826766746,
+   0.4999806918683766,
+   -2.7681380042971097e-05,
+   -0.8090266388249382,
+   0.30902298403870193
+  ],
+  [
+   -2.6622534382251395,
+   0.6160505420834196,
+   0.97765328498749,
+   0.4999944604483255,
+   0.5000157348007899,
+   0.4999711168773292,
+   0.5000186864118683
+  ],
+  [
+   -0.026481937768049777,
+   -0.244659683174696,
+   -2.8874675104370877,
+   0.31157025363947605,
+   0.810530083675536,
+   0.013538980126178574,
+   -0.4957637103712858
+  ],
+  [
+   1.0359988673401317,
+   -2.3984676161284573,
+   1.253920828524128,
+   0.8156780046304558,
+   0.29807052091757763,
+   -0.49577898686733013,
+   -0.005153009102024635
+  ]
+ ],
+ "title": "4 truncated icosahedron in a truncated icosahedron",
+ "found_by": "joegun",
+ "credit": "joegun",
+ "source": "https://polypack.fly.dev",
+ "polypack_problem": "polyhedra/ticintic/4",
+ "polypack_s": 2.1938697074745748
+}

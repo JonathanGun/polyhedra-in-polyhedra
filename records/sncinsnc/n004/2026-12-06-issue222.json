@@ -1,0 +1,63 @@
+{
+ "problem": "min/snub_cube_in_snub_cube",
+ "piece": "snub_cube",
+ "container": "snub_cube",
+ "n": 4,
+ "s": 2.17627,
+ "s_plus": "2.17627+",
+ "s_full": 2.1762788501769,
+ "measure": "edge length of the container divided by the edge length of the pieces",
+ "clearance": {
+  "min_pair_gap_target": 1e-07,
+  "wall_gap_target": 1e-07,
+  "min_pair_gap": 1.0000020218756475e-07,
+  "min_wall_gap": 1.0000008821009487e-07
+ },
+ "format": "[x, y, z, qw, qx, qy, qz] per piece: a copy of the canonical piece solid (src/solids.json, 50-digit coordinates in src/solids_hp.json) rotated by the scalar-first quaternion q and centred at (x, y, z); container = s_full x canonical container solid, centred at the origin, canonical orientation",
+ "method": "basin hopping over rigid-body poses, local step a quadratic penalty method with the container scale as a variable (separating-plane overlap and containment penalties, L-BFGS, penalty weight raised until overlap vanishes); clearance added with src/claim.py make_claim_fast",
+ "date": "2026-12-06",
+ "pieces": [
+  [
+   -0.7266412337334753,
+   0.4008791596615984,
+   -1.3423139002747848,
+   0.9999959144660736,
+   0.0004878422937727852,
+   -0.0016503586542494187,
+   0.002282406048469689
+  ],
+  [
+   -0.9328662139350957,
+   -0.5623678905434971,
+   0.9645150952533729,
+   0.9208689792785805,
+   -0.08428086582498429,
+   -0.23920561185774836,
+   -0.2961042618976917
+  ],
+  [
+   1.2203715245022084,
+   -0.8322625882210286,
+   -0.3511163205039144,
+   0.8742234557607329,
+   0.22672833695609648,
+   -0.4012165499251248,
+   0.15281652621710942
+  ],
+  [
+   0.48433184566619575,
+   1.2381738098361854,
+   0.7375981069562741,
+   0.6933310193798757,
+   -0.6133752048941847,
+   0.3721955628783892,
+   -0.0673306658241123
+  ]
+ ],
+ "title": "4 snub cube in a snub cube",
+ "found_by": "joegun",
+ "credit": "joegun",
+ "source": "https://polypack.fly.dev",
+ "polypack_problem": "polyhedra/sncinsnc/4",
+ "polypack_s": 2.1762787122787155
+}

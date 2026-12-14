@@ -1,0 +1,117 @@
+{
+ "problem": "min/snub_dodecahedron_in_snub_dodecahedron",
+ "piece": "snub_dodecahedron",
+ "container": "snub_dodecahedron",
+ "n": 10,
+ "s": 2.77252,
+ "s_plus": "2.77252+",
+ "s_full": 2.7725275071107,
+ "measure": "edge length of the container divided by the edge length of the pieces",
+ "clearance": {
+  "min_pair_gap_target": 1e-07,
+  "wall_gap_target": 1e-07,
+  "min_pair_gap": 1.000002036103181e-07,
+  "min_wall_gap": 1.0000009442734381e-07
+ },
+ "format": "[x, y, z, qw, qx, qy, qz] per piece: a copy of the canonical piece solid (src/solids.json, 50-digit coordinates in src/solids_hp.json) rotated by the scalar-first quaternion q and centred at (x, y, z); container = s_full x canonical container solid, centred at the origin, canonical orientation",
+ "method": "basin hopping over rigid-body poses, local step a quadratic penalty method with the container scale as a variable (separating-plane overlap and containment penalties, L-BFGS, penalty weight raised until overlap vanishes); clearance added with src/claim.py make_claim_fast",
+ "date": "2026-12-06",
+ "pieces": [
+  [
+   1.6984850294431686,
+   1.8461744985887416,
+   2.790840091630944,
+   0.008138792086102357,
+   -0.14581472216218072,
+   0.5098800559679376,
+   -0.847758311896898
+  ],
+  [
+   -2.344563623619842,
+   -2.3413167295042356,
+   -1.775548075191359,
+   0.6449249572733171,
+   -0.4920262539236065,
+   -0.17990641565665977,
+   0.5564311696351006
+  ],
+  [
+   0.9653326330093616,
+   0.7066178162544307,
+   -3.5475194688593104,
+   0.3998673429283408,
+   -0.4671292355948556,
+   0.3904505041176971,
+   -0.6851604112514316
+  ],
+  [
+   -1.9825847825899314,
+   -2.0963675147963197,
+   2.3808231306821073,
+   0.6312624163358076,
+   0.4295152380971867,
+   0.25929502314733527,
+   0.5914309029254537
+  ],
+  [
+   1.7226022574160325,
+   -2.7990948374244096,
+   -1.81151383589663,
+   0.6166620924631281,
+   0.5652948366776835,
+   0.2694173444524894,
+   -0.47705754983305343
+  ],
+  [
+   -2.363801892149354,
+   2.0393189180156295,
+   1.9852111345053025,
+   0.4357181790313045,
+   0.05599046668061178,
+   0.8957584357188629,
+   -0.06805557244654585
+  ],
+  [
+   -2.653323022509,
+   1.6115696729913074,
+   -2.0748595462744452,
+   0.9299457687368837,
+   0.01799042450372812,
+   0.15471363202716942,
+   0.3330779246655408
+  ],
+  [
+   2.1402514761019744,
+   -2.159781840105931,
+   2.219967601405497,
+   0.6693083725560252,
+   0.27735818122250616,
+   0.29200689442462446,
+   -0.624364248931531
+  ],
+  [
+   0.5296489732762066,
+   3.6348163718055315,
+   -0.6660632812698276,
+   0.2597304502864106,
+   -0.08427400849814147,
+   -0.06532825842442254,
+   -0.9597761214663061
+  ],
+  [
+   3.658410260329324,
+   0.6088576919484656,
+   -0.45502308984840467,
+   0.19877897052978036,
+   -0.7468079080241535,
+   0.48476720320349964,
+   -0.40959202639451503
+  ]
+ ],
+ "title": "10 snub dodecahedron in a snub dodecahedron",
+ "found_by": "joegun",
+ "credit": "joegun",
+ "source": "https://polypack.fly.dev",
+ "polypack_problem": "polyhedra/sndinsnd/10",
+ "polypack_s": 2.7725274098161474
+}

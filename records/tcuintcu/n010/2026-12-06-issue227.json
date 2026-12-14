@@ -1,0 +1,117 @@
+{
+ "problem": "min/truncated_cube_in_truncated_cube",
+ "piece": "truncated_cube",
+ "container": "truncated_cube",
+ "n": 10,
+ "s": 2.7905,
+ "s_plus": "2.79050+",
+ "s_full": 2.7905043025189,
+ "measure": "edge length of the container divided by the edge length of the pieces",
+ "clearance": {
+  "min_pair_gap_target": 1e-07,
+  "wall_gap_target": 1e-07,
+  "min_pair_gap": 1.000002022214794e-07,
+  "min_wall_gap": 1.0000011352317983e-07
+ },
+ "format": "[x, y, z, qw, qx, qy, qz] per piece: a copy of the canonical piece solid (src/solids.json, 50-digit coordinates in src/solids_hp.json) rotated by the scalar-first quaternion q and centred at (x, y, z); container = s_full x canonical container solid, centred at the origin, canonical orientation",
+ "method": "basin hopping over rigid-body poses, local step a quadratic penalty method with the container scale as a variable (separating-plane overlap and containment penalties, L-BFGS, penalty weight raised until overlap vanishes); clearance added with src/claim.py make_claim_fast",
+ "date": "2026-12-06",
+ "pieces": [
+  [
+   -1.625208561557537,
+   -1.4312508634624388,
+   2.1613297853091504,
+   0.49997682749798117,
+   0.49997682749653655,
+   -0.5000231714289598,
+   -0.5000231714287625
+  ],
+  [
+   2.0932547554790344,
+   1.641240260813739,
+   -1.5157614861484996,
+   0.3842710929692927,
+   -0.9227961690215453,
+   0.013262657226865742,
+   -0.024638576879107973
+  ],
+  [
+   -2.161305239255037,
+   2.161314506212597,
+   -0.252929376496919,
+   0.49999479360625887,
+   0.49999876391262255,
+   0.5000040244410296,
+   -0.5000024179894118
+  ],
+  [
+   2.0034049526119655,
+   0.06300137062771805,
+   0.3193807343994177,
+   0.697516515544293,
+   -0.2674285645331121,
+   0.6064221549378441,
+   -0.2724056596608237
+  ],
+  [
+   0.7890723755330201,
+   -2.1613297853096283,
+   2.1613297853108953,
+   0.5000000000002558,
+   -0.5000000000016074,
+   -0.49999999999973105,
+   0.49999999999840583
+  ],
+  [
+   0.34233076832045184,
+   2.1613297852476685,
+   2.1613297852782356,
+   1.4182087812558272e-11,
+   -6.397437236695383e-12,
+   -3.773330064395003e-12,
+   -1.0
+  ],
+  [
+   2.064785323527008,
+   -1.6645235723065783,
+   -1.5054559775014973,
+   0.670422080903908,
+   0.27838152801710575,
+   0.6179072701207017,
+   0.3020406658503415
+  ],
+  [
+   -0.40232676622330954,
+   0.0004588458548224363,
+   -2.1613297308722057,
+   0.9236232204780525,
+   2.0839558274271814e-08,
+   8.258392488855769e-09,
+   -0.3833016391743589
+  ],
+  [
+   -2.1613297824584077,
+   -2.1613297853093023,
+   -0.2528838770772357,
+   3.5752533375210273e-13,
+   3.6547632715677144e-13,
+   0.7071067811869918,
+   0.7071067811861033
+  ],
+  [
+   -2.0719655705775195,
+   0.9838932377278289,
+   2.1612935214071016,
+   0.000294099509674789,
+   0.7071040723308416,
+   0.0002979187546326917,
+   -0.7071093661118018
+  ]
+ ],
+ "title": "10 truncated cube in a truncated cube",
+ "found_by": "joegun",
+ "credit": "joegun",
+ "source": "https://polypack.fly.dev",
+ "polypack_problem": "polyhedra/tcuintcu/10",
+ "polypack_s": 2.790504145553907
+}

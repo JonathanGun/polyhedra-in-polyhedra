@@ -1,0 +1,117 @@
+{
+ "problem": "min/truncated_cuboctahedron_in_truncated_cuboctahedron",
+ "piece": "truncated_cuboctahedron",
+ "container": "truncated_cuboctahedron",
+ "n": 10,
+ "s": 2.77072,
+ "s_plus": "2.77072+",
+ "s_full": 2.7707289827424,
+ "measure": "edge length of the container divided by the edge length of the pieces",
+ "clearance": {
+  "min_pair_gap_target": 1e-07,
+  "wall_gap_target": 1e-07,
+  "min_pair_gap": 1.0000020453350352e-07,
+  "min_wall_gap": 1.0000004735388757e-07
+ },
+ "format": "[x, y, z, qw, qx, qy, qz] per piece: a copy of the canonical piece solid (src/solids.json, 50-digit coordinates in src/solids_hp.json) rotated by the scalar-first quaternion q and centred at (x, y, z); container = s_full x canonical container solid, centred at the origin, canonical orientation",
+ "method": "basin hopping over rigid-body poses, local step a quadratic penalty method with the container scale as a variable (separating-plane overlap and containment penalties, L-BFGS, penalty weight raised until overlap vanishes); clearance added with src/claim.py make_claim_fast",
+ "date": "2026-12-05",
+ "pieces": [
+  [
+   -3.047623619833157,
+   -2.8018045070554023,
+   0.23491063807817036,
+   0.3738938881806059,
+   0.03911431560127186,
+   -0.031151982807041557,
+   -0.9261225538034491
+  ],
+  [
+   -0.18241409729117564,
+   -2.842231731404746,
+   -3.0935873175467896,
+   0.6544459970651397,
+   -0.27138199980307254,
+   -0.26870956911903043,
+   -0.6525698541705441
+  ],
+  [
+   2.845052940752559,
+   -3.096172874595861,
+   0.08956065564449048,
+   0.00026413271503344135,
+   -0.9238793124467882,
+   -0.3826833412106966,
+   -0.0006376727816234781
+  ],
+  [
+   -0.40738067957348056,
+   2.5954943496338143,
+   -3.0739256591166573,
+   0.6797929981676974,
+   0.3593609110863372,
+   -0.6184246943854959,
+   -0.16214842768148197
+  ],
+  [
+   2.3620623391583533,
+   3.2492408570674596,
+   0.0017674172484743085,
+   0.39439422991902084,
+   -0.05885155444849064,
+   0.9170509497377418,
+   -0.0026910092316200594
+  ],
+  [
+   -0.4267045430306319,
+   2.7709381335807537,
+   2.89406411219527,
+   0.6116746151409582,
+   -0.3013157529897941,
+   0.2165758619585503,
+   -0.6986829597244126
+  ],
+  [
+   -3.3336180739273953,
+   2.167735280868162,
+   -0.04782675637507589,
+   0.3035985737760241,
+   -0.6251349762271232,
+   -0.33598992192860716,
+   0.6357239494160077
+  ],
+  [
+   0.02134168167654659,
+   -0.31167424015442374,
+   0.03805683821389852,
+   0.3174708028231095,
+   -0.6244589456359797,
+   -0.21015319541346955,
+   -0.6819816339371311
+  ],
+  [
+   2.8812986834706313,
+   0.12362960606512315,
+   3.052525553274541,
+   0.6324665579857723,
+   0.22005765622732926,
+   -0.319541708773803,
+   -0.6704131392800133
+  ],
+  [
+   3.04075336784677,
+   0.12670950888332905,
+   -2.9004724367462935,
+   0.3826685525163287,
+   0.00337465855178372,
+   -0.923843609383956,
+   0.008147146441624035
+  ]
+ ],
+ "title": "10 truncated cuboctahedron in a truncated cuboctahedron",
+ "found_by": "joegun",
+ "credit": "joegun",
+ "source": "https://polypack.fly.dev",
+ "polypack_problem": "polyhedra/tcointco/10",
+ "polypack_s": 2.7707288863657595
+}

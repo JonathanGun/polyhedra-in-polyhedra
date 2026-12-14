@@ -1,0 +1,72 @@
+{
+ "problem": "min/snub_dodecahedron_in_snub_dodecahedron",
+ "piece": "snub_dodecahedron",
+ "container": "snub_dodecahedron",
+ "n": 5,
+ "s": 2.36028,
+ "s_plus": "2.36028+",
+ "s_full": 2.3602863974294,
+ "measure": "edge length of the container divided by the edge length of the pieces",
+ "clearance": {
+  "min_pair_gap_target": 1e-07,
+  "wall_gap_target": 1e-07,
+  "min_pair_gap": 1.0000020370653568e-07,
+  "min_wall_gap": 1.000001255135885e-07
+ },
+ "format": "[x, y, z, qw, qx, qy, qz] per piece: a copy of the canonical piece solid (src/solids.json, 50-digit coordinates in src/solids_hp.json) rotated by the scalar-first quaternion q and centred at (x, y, z); container = s_full x canonical container solid, centred at the origin, canonical orientation",
+ "method": "basin hopping over rigid-body poses, local step a quadratic penalty method with the container scale as a variable (separating-plane overlap and containment penalties, L-BFGS, penalty weight raised until overlap vanishes); clearance added with src/claim.py make_claim_fast",
+ "date": "2026-12-06",
+ "pieces": [
+  [
+   1.6996829675779368,
+   -0.26239066109722253,
+   -2.3753135242196306,
+   1.0,
+   -1.464816363368505e-08,
+   -3.768184314133834e-09,
+   9.853089644559352e-09
+  ],
+  [
+   -1.5164805202896832,
+   -0.03262759822796477,
+   2.445290659925059,
+   0.9999999999999996,
+   -1.7511138383648967e-08,
+   1.6288715106187572e-09,
+   2.7516523118915287e-08
+  ],
+  [
+   1.8525786771272603,
+   1.9560926446169404,
+   0.9110012250765652,
+   0.9999999999999998,
+   -1.510475354486432e-08,
+   -1.5608894309348473e-08,
+   -1.0354136093185499e-08
+  ],
+  [
+   -1.5228151709397209,
+   2.207635532749322,
+   -1.1633490832425215,
+   0.9999999999999997,
+   2.0327787438987147e-08,
+   -1.8020660222011376e-08,
+   6.780924090998005e-09
+  ],
+  [
+   -1.8954045804380233,
+   -1.9864722738459892,
+   -1.004579776656638,
+   0.9999999999999993,
+   -1.749265217526813e-08,
+   -2.813371804107021e-08,
+   -2.0658533638746976e-08
+  ]
+ ],
+ "title": "5 snub dodecahedron in a snub dodecahedron",
+ "found_by": "joegun",
+ "credit": "joegun",
+ "source": "https://polypack.fly.dev",
+ "polypack_problem": "polyhedra/sndinsnd/5",
+ "polypack_s": 2.3602863045745877
+}

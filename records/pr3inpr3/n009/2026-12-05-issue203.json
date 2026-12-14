@@ -1,0 +1,108 @@
+{
+ "problem": "min/prism3_in_prism3",
+ "piece": "prism3",
+ "container": "prism3",
+ "n": 9,
+ "s": 2.46058,
+ "s_plus": "2.46058+",
+ "s_full": 2.4605858429669,
+ "measure": "edge length of the container divided by the edge length of the pieces",
+ "clearance": {
+  "min_pair_gap_target": 1e-07,
+  "wall_gap_target": 1e-07,
+  "min_pair_gap": 1.0000020028869174e-07,
+  "min_wall_gap": 1.0000002559351628e-07
+ },
+ "format": "[x, y, z, qw, qx, qy, qz] per piece: a copy of the canonical piece solid (src/solids.json, 50-digit coordinates in src/solids_hp.json) rotated by the scalar-first quaternion q and centred at (x, y, z); container = s_full x canonical container solid, centred at the origin, canonical orientation",
+ "method": "basin hopping over rigid-body poses, local step a quadratic penalty method with the container scale as a variable (separating-plane overlap and containment penalties, L-BFGS, penalty weight raised until overlap vanishes); clearance added with src/claim.py make_claim_fast",
+ "date": "2026-12-05",
+ "pieces": [
+  [
+   0.843269427813671,
+   9.411741534830235e-10,
+   -0.7302927482639157,
+   1.0,
+   -4.729622258759248e-13,
+   7.0194403500510384e-12,
+   -8.755891825393983e-13
+  ],
+  [
+   -0.41339040092816576,
+   -0.7162985642704617,
+   -0.7022219823719957,
+   0.9999811666773288,
+   -0.0006939831904061986,
+   0.0003977780541334337,
+   0.006084936367749718
+  ],
+  [
+   -0.37848995466175567,
+   0.6536074238810631,
+   -0.7003350042288026,
+   0.9999142648542882,
+   -0.010042030969282066,
+   0.0022299238785661963,
+   0.008102344994880011
+  ],
+  [
+   -0.132959530141175,
+   -0.2006904920058418,
+   -0.7302927482782905,
+   1.4404069616171351e-10,
+   4.2154531382253746e-16,
+   3.47059208016441e-14,
+   -1.0
+  ],
+  [
+   0.8432694278448988,
+   9.411741254398173e-10,
+   0.2697074249420335,
+   1.0,
+   -4.247254086504236e-12,
+   1.1467115782657108e-11,
+   -4.183735080943196e-12
+  ],
+  [
+   -0.4216347147458547,
+   -0.7302927462899766,
+   0.616987209143323,
+   1.0,
+   3.629705376481556e-11,
+   -2.0956153393079284e-11,
+   1.2831512431538515e-12
+  ],
+  [
+   -0.42163471476339154,
+   0.7302927482026996,
+   0.5788296161200643,
+   1.0,
+   -6.083994827919592e-11,
+   -3.37945074133661e-11,
+   8.536405908316068e-12
+  ],
+  [
+   -0.050021605996518205,
+   0.003163661625694049,
+   0.7417018341270816,
+   0.10515379149024377,
+   -0.42971033230920175,
+   -0.5056413530741817,
+   -0.7406878779237936
+  ],
+  [
+   0.26591905863136794,
+   9.093781377290782e-10,
+   0.03941476422677493,
+   0.6123724357344605,
+   0.6123724356513094,
+   0.35355339057038127,
+   -0.35355339062624536
+  ]
+ ],
+ "title": "9 prism3 in a prism3",
+ "found_by": "joegun",
+ "credit": "joegun",
+ "source": "https://polypack.fly.dev",
+ "polypack_problem": "polyhedra/pr3inpr3/9",
+ "polypack_s": 2.4605852421341337
+}

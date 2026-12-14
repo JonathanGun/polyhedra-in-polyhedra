@@ -1,0 +1,126 @@
+{
+ "problem": "min/prism5_l3_in_cube",
+ "piece": "prism5_l3",
+ "container": "cube",
+ "n": 11,
+ "s": 4.57927,
+ "s_plus": "4.57927+",
+ "s_full": 4.5792773477066,
+ "measure": "linear size of the container divided by the linear size of the pieces (same canonical solid)",
+ "clearance": {
+  "min_pair_gap_target": 1e-07,
+  "wall_gap_target": 1e-07,
+  "min_pair_gap": 1.000002014896723e-07,
+  "min_wall_gap": 1.000000442452631e-07
+ },
+ "format": "[x, y, z, qw, qx, qy, qz] per piece: a copy of the canonical piece solid (src/solids.json, 50-digit coordinates in src/solids_hp.json) rotated by the scalar-first quaternion q and centred at (x, y, z); container = s_full x canonical container solid, centred at the origin, canonical orientation",
+ "method": "basin hopping over rigid-body poses, local step a quadratic penalty method with the container edge as a variable (separating-plane overlap and containment penalties, L-BFGS, penalty weight raised until overlap vanishes); warm starts from n+1 packings with one prism deleted and from rescaled packings of sibling prism lengths; clearance added with src/claim.py make_claim_fast",
+ "date": "2026-12-04",
+ "pieces": [
+  [
+   -1.4587607644066827,
+   0.7665678428239261,
+   1.4198489273130939,
+   0.32135410276786774,
+   -0.32667105239678323,
+   0.6315316832864173,
+   0.6254480771140489
+  ],
+  [
+   -1.5535168415095053,
+   0.7896385290548312,
+   -1.4730339628630755,
+   0.5658368547078503,
+   -0.565836854760345,
+   0.4240620872394609,
+   0.42406208721761424
+  ],
+  [
+   1.4480417753484287,
+   0.7667480601147395,
+   -1.4195305252230515,
+   0.6252162149879817,
+   -0.6209570083522695,
+   -0.33293205124365105,
+   -0.33566847863479254
+  ],
+  [
+   1.54989739478592,
+   0.7896385290441377,
+   1.4777580835232342,
+   0.41879050926339406,
+   -0.4187905092213454,
+   -0.5697495145327739,
+   -0.5697495146348981
+  ],
+  [
+   0.013033531248057293,
+   0.7651207620519099,
+   -1.4263287650928356,
+   0.6937866742741162,
+   0.694122342536926,
+   -0.13543681824822185,
+   0.13605547564692058
+  ],
+  [
+   0.6935263352040211,
+   0.7756068083174651,
+   0.15280756278059737,
+   0.05774558570931254,
+   0.05689452413459498,
+   -0.7038778052985838,
+   0.7056801652750597
+  ],
+  [
+   -0.010708313116155834,
+   0.7673357543335516,
+   1.4152171550125086,
+   0.1288704824710766,
+   0.12926172481217443,
+   0.6944670258236845,
+   -0.6959880424905729
+  ],
+  [
+   -0.6875266643657351,
+   0.7725893516833189,
+   -0.16619165984268938,
+   0.5360649703754006,
+   0.5364546631485476,
+   0.4613383974701632,
+   -0.4604537163953191
+  ],
+  [
+   1.4806215793589577,
+   -1.5617115408406244,
+   0.7499209111787501,
+   0.0060508035960131264,
+   -0.45395017528133946,
+   0.8909273829615422,
+   0.011875370612372496
+  ],
+  [
+   -0.00657942169525206,
+   -1.4389785146500884,
+   0.7639553794909094,
+   0.9876700423648588,
+   0.0006748065954676261,
+   -0.004278668013638306,
+   -0.15649001581917588
+  ],
+  [
+   -1.480682317714753,
+   -1.5614114447069252,
+   -0.7382854570377845,
+   0.890874934505445,
+   -0.01187585996934634,
+   -0.006052780607983497,
+   -0.4540530573257042
+  ]
+ ],
+ "title": "11 pentagonal prisms of height 3 in a cube",
+ "found_by": "joegun",
+ "credit": "joegun",
+ "source": "https://polypack.fly.dev",
+ "polypack_problem": "polyhedra/pr5l3incub/11",
+ "polypack_s": 4.5792769325591625
+}

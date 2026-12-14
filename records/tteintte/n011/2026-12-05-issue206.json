@@ -1,0 +1,126 @@
+{
+ "problem": "min/truncated_tetrahedron_in_truncated_tetrahedron",
+ "piece": "truncated_tetrahedron",
+ "container": "truncated_tetrahedron",
+ "n": 11,
+ "s": 2.5,
+ "s_plus": "2.50000+",
+ "s_full": 2.5000002857878,
+ "measure": "edge length of the container divided by the edge length of the pieces",
+ "clearance": {
+  "min_pair_gap_target": 1e-07,
+  "wall_gap_target": 1e-07,
+  "min_pair_gap": 1.0000020130636236e-07,
+  "min_wall_gap": 1.0000000205678816e-07
+ },
+ "format": "[x, y, z, qw, qx, qy, qz] per piece: a copy of the canonical piece solid (src/solids.json, 50-digit coordinates in src/solids_hp.json) rotated by the scalar-first quaternion q and centred at (x, y, z); container = s_full x canonical container solid, centred at the origin, canonical orientation",
+ "method": "basin hopping over rigid-body poses, local step a quadratic penalty method with the container scale as a variable (separating-plane overlap and containment penalties, L-BFGS, penalty weight raised until overlap vanishes); clearance added with src/claim.py make_claim_fast",
+ "date": "2026-12-05",
+ "pieces": [
+  [
+   1.5909903875829974,
+   -0.17677670971233686,
+   -0.17677670971489295,
+   0.49999999999861017,
+   0.49999999999978834,
+   -0.4999999999994333,
+   0.5000000000021683
+  ],
+  [
+   0.1767767097412753,
+   -1.5909903875707212,
+   -0.17677670972878945,
+   3.8631810651184637e-13,
+   1.0,
+   3.282651853262306e-13,
+   5.603056548679441e-13
+  ],
+  [
+   -0.17677670971231393,
+   0.17677670972882972,
+   -1.590990387568974,
+   1.933979575779283e-12,
+   -7.858260632323487e-13,
+   1.0,
+   -1.6051647008589486e-12
+  ],
+  [
+   0.8838835486651548,
+   -0.8838835486432137,
+   -0.883883548655217,
+   1.50267042986642e-12,
+   0.7071067811875835,
+   2.952065491506836e-13,
+   -0.7071067811855116
+  ],
+  [
+   -0.8838835486431319,
+   0.8838835486691587,
+   -0.8838835486511407,
+   4.325975401507883e-13,
+   0.707106781185643,
+   1.5465816832166668e-12,
+   0.7071067811874521
+  ],
+  [
+   0.17677670972895324,
+   1.5909903875829803,
+   0.17677670972633686,
+   0.5000000000013636,
+   0.5000000000002182,
+   -0.5000000000005624,
+   -0.4999999999978558
+  ],
+  [
+   0.17677670974275594,
+   0.1767767097412596,
+   1.5909903875845992,
+   0.500000000000084,
+   0.4999999999993594,
+   0.5000000000002536,
+   0.5000000000003031
+  ],
+  [
+   0.883883548669201,
+   0.8838835486650849,
+   0.8838835486570505,
+   3.0344904388620246e-13,
+   0.7071067811875752,
+   -0.7071067811855198,
+   1.5053369655295874e-12
+  ],
+  [
+   -1.59099038757063,
+   0.17677670974272208,
+   -0.17677670972731163,
+   0.4999999999997276,
+   -0.49999999999990474,
+   -0.5000000000006448,
+   -0.4999999999997229
+  ],
+  [
+   -0.17677670973381937,
+   -0.17677670973387152,
+   0.17677670974779033,
+   3.730278242719552e-12,
+   0.7071067811884153,
+   -2.2922492848008315e-14,
+   -0.7071067811846798
+  ],
+  [
+   -0.8838835486554988,
+   -0.883883548655584,
+   0.8838835486694949,
+   0.49999999999976064,
+   -0.5000000000007245,
+   0.49999999999977934,
+   0.4999999999997356
+  ]
+ ],
+ "title": "11 truncated tetrahedron in a truncated tetrahedron",
+ "found_by": "joegun",
+ "credit": "joegun",
+ "source": "https://polypack.fly.dev",
+ "polypack_problem": "polyhedra/tteintte/11",
+ "polypack_s": 2.5000000000204325
+}

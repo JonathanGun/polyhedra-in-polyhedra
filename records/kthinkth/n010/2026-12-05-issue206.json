@@ -1,0 +1,117 @@
+{
+ "problem": "min/tetrakis_hexahedron_in_tetrakis_hexahedron",
+ "piece": "tetrakis_hexahedron",
+ "container": "tetrakis_hexahedron",
+ "n": 10,
+ "s": 2.69203,
+ "s_plus": "2.69203+",
+ "s_full": 2.6920361620681,
+ "measure": "linear size of the container divided by the linear size of the pieces (same canonical solid)",
+ "clearance": {
+  "min_pair_gap_target": 1e-07,
+  "wall_gap_target": 1e-07,
+  "min_pair_gap": 1.0000020284208049e-07,
+  "min_wall_gap": 1.0000003181076522e-07
+ },
+ "format": "[x, y, z, qw, qx, qy, qz] per piece: a copy of the canonical piece solid (src/solids.json, 50-digit coordinates in src/solids_hp.json) rotated by the scalar-first quaternion q and centred at (x, y, z); container = s_full x canonical container solid, centred at the origin, canonical orientation",
+ "method": "basin hopping over rigid-body poses, local step a quadratic penalty method with the container scale as a variable (separating-plane overlap and containment penalties, L-BFGS, penalty weight raised until overlap vanishes); clearance added with src/claim.py make_claim_fast",
+ "date": "2026-12-05",
+ "pieces": [
+  [
+   -2.421178411798652,
+   0.10340272314519293,
+   0.5416690514217298,
+   1.0,
+   -1.2815894115820623e-10,
+   -3.820601512222717e-12,
+   7.140889796616e-11
+  ],
+  [
+   2.4209058376410044,
+   0.5422141998718731,
+   0.10449301987235615,
+   1.0,
+   1.2160845494839114e-10,
+   5.85799612151169e-11,
+   -6.368228373356631e-11
+  ],
+  [
+   -1.4161575747743012,
+   -1.2171994151664898,
+   -1.9819705709026816,
+   0.9999982691739117,
+   -0.0012373123299634127,
+   0.0012408993127698566,
+   0.0006252009874138144
+  ],
+  [
+   0.21866589360789174,
+   2.5016955663996954,
+   0.3806347424846884,
+   1.0,
+   -2.19534103181872e-12,
+   2.0870914109035556e-10,
+   9.65826652645156e-11
+  ],
+  [
+   -1.7946752916603685,
+   1.7946752916200661,
+   -1.7946752917855398,
+   1.0,
+   -5.826127924883927e-11,
+   2.6972331069665022e-11,
+   -4.034181089866624e-11
+  ],
+  [
+   -0.8240242391768818,
+   -2.2800008179616915,
+   0.6681130980893278,
+   1.0,
+   -2.104822347448147e-11,
+   -5.1793096190457625e-11,
+   -1.2995003047584896e-11
+  ],
+  [
+   -0.2192889202740817,
+   0.3803232293087148,
+   2.501851322917278,
+   1.0,
+   -2.1303934134135795e-11,
+   7.67760925897863e-11,
+   1.665909108887888e-10
+  ],
+  [
+   1.7946752917215685,
+   -1.7946752916963742,
+   1.7946752916007407,
+   1.0,
+   2.8157130010985502e-11,
+   -2.1733457023941063e-11,
+   1.8417876552900716e-11
+  ],
+  [
+   0.8249782487048173,
+   0.6700211176493788,
+   -2.2795238132535767,
+   1.0,
+   2.6586959622752257e-11,
+   -9.875132599542385e-12,
+   7.965956348435638e-12
+  ],
+  [
+   1.4170321886480821,
+   -1.9834937868950904,
+   -1.2225840431096349,
+   0.9999999999886247,
+   -2.6083415801191125e-06,
+   3.755623831098778e-06,
+   -1.357478184897222e-06
+  ]
+ ],
+ "title": "10 tetrakis hexahedron in a tetrakis hexahedron",
+ "found_by": "joegun",
+ "credit": "joegun",
+ "source": "https://polypack.fly.dev",
+ "polypack_problem": "polyhedra/kthinkth/10",
+ "polypack_s": 2.6920360323189287
+}

@@ -1,0 +1,63 @@
+{
+ "problem": "min/prism6_l2_in_cube",
+ "piece": "prism6_l2",
+ "container": "cube",
+ "n": 4,
+ "s": 3.5797,
+ "s_plus": "3.57970+",
+ "s_full": 3.5797080801222,
+ "measure": "linear size of the container divided by the linear size of the pieces (same canonical solid)",
+ "clearance": {
+  "min_pair_gap_target": 1e-07,
+  "wall_gap_target": 1e-07,
+  "min_pair_gap": 1.000002015927008e-07,
+  "min_wall_gap": 1.0000003425325588e-07
+ },
+ "format": "[x, y, z, qw, qx, qy, qz] per piece: a copy of the canonical piece solid (src/solids.json, 50-digit coordinates in src/solids_hp.json) rotated by the scalar-first quaternion q and centred at (x, y, z); container = s_full x canonical container solid, centred at the origin, canonical orientation",
+ "method": "basin hopping over rigid-body poses, local step a quadratic penalty method with the container scale as a variable (separating-plane overlap and containment penalties, L-BFGS, penalty weight raised until overlap vanishes); clearance added with src/claim.py make_claim_fast",
+ "date": "2026-12-05",
+ "pieces": [
+  [
+   -0.7898539341539693,
+   -0.7917181270486567,
+   0.8949269951029796,
+   0.1620748708504855,
+   -0.6882817273764026,
+   -0.1620748708479158,
+   0.6882817273749068
+  ],
+  [
+   -0.8949269951195061,
+   0.7917181155785509,
+   -0.7898539341551333,
+   1.2199111487704177e-12,
+   0.22920848049311254,
+   0.9733773535839215,
+   -1.9468507751596588e-12
+  ],
+  [
+   0.789853934153182,
+   -0.7917181270515254,
+   -0.8949269950462732,
+   0.16207487080795477,
+   0.6882817273864488,
+   -0.16207487080515898,
+   -0.6882817273849439
+  ],
+  [
+   0.894926995026469,
+   0.7917181155868015,
+   0.7898539341520356,
+   0.2881883100218873,
+   -1.3727291122922707e-13,
+   -2.175901564311807e-12,
+   0.9575737558886672
+  ]
+ ],
+ "title": "4 prism6 l2 in a cube",
+ "found_by": "joegun",
+ "credit": "joegun",
+ "source": "https://polypack.fly.dev",
+ "polypack_problem": "polyhedra/pr6l2incub/4",
+ "polypack_s": 3.579707780112355
+}

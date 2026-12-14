@@ -1,0 +1,117 @@
+{
+ "problem": "min/triakis_tetrahedron_in_triakis_tetrahedron",
+ "piece": "triakis_tetrahedron",
+ "container": "triakis_tetrahedron",
+ "n": 10,
+ "s": 2.59952,
+ "s_plus": "2.59952+",
+ "s_full": 2.5995233801748,
+ "measure": "linear size of the container divided by the linear size of the pieces (same canonical solid)",
+ "clearance": {
+  "min_pair_gap_target": 1e-07,
+  "wall_gap_target": 1e-07,
+  "min_pair_gap": 1.0000020154724939e-07,
+  "min_wall_gap": 1.0000004602161994e-07
+ },
+ "format": "[x, y, z, qw, qx, qy, qz] per piece: a copy of the canonical piece solid (src/solids.json, 50-digit coordinates in src/solids_hp.json) rotated by the scalar-first quaternion q and centred at (x, y, z); container = s_full x canonical container solid, centred at the origin, canonical orientation",
+ "method": "basin hopping over rigid-body poses, local step a quadratic penalty method with the container scale as a variable (separating-plane overlap and containment penalties, L-BFGS, penalty weight raised until overlap vanishes); clearance added with src/claim.py make_claim_fast",
+ "date": "2026-12-06",
+ "pieces": [
+  [
+   1.5424098184564852,
+   -1.6280221182148766,
+   1.6458277826711045,
+   0.5706251629145629,
+   0.5853671662842711,
+   0.5758980938093464,
+   -0.008578439940486507
+  ],
+  [
+   -1.555416597063058,
+   -1.501586239448062,
+   -1.5827449079454021,
+   0.5665887775295302,
+   0.6014809176115168,
+   0.0026585066383108384,
+   -0.5631969418145438
+  ],
+  [
+   1.6965506193641136,
+   1.6965506193581692,
+   -1.6965506193699622,
+   2.356679427172775e-13,
+   -0.5773502691895641,
+   -0.5773502691895985,
+   0.5773502691897149
+  ],
+  [
+   0.10173854465212022,
+   1.6665830925663105,
+   -0.11893137333307462,
+   0.2973536897659159,
+   0.8484905050746623,
+   0.3069607288653914,
+   0.31212138170136294
+  ],
+  [
+   -0.2792688218435156,
+   -0.28898010649509653,
+   1.5071343231675975,
+   0.44426195934345164,
+   -0.5839262554000041,
+   0.444261959324859,
+   0.5140941073691507
+  ],
+  [
+   0.09842930162190539,
+   0.10089969548047084,
+   -1.68713557671198,
+   0.4971841393508131,
+   0.4987795553830724,
+   0.5095645143171936,
+   -0.49433884376866294
+  ],
+  [
+   -1.6176218465176397,
+   0.15346112972497689,
+   0.024255029623606733,
+   0.48686982655945565,
+   0.706285382420462,
+   0.15472309571755644,
+   -0.49008110983461034
+  ],
+  [
+   1.674037431985816,
+   -0.03871930278177842,
+   0.08398895918370239,
+   0.8780810655419099,
+   0.2534579942789008,
+   -0.28564010840027,
+   0.28834426636571564
+  ],
+  [
+   -1.6965506292888073,
+   1.6965506193657234,
+   1.6965506292811874,
+   0.4999999999955669,
+   -0.5000000000016566,
+   0.5000000000017136,
+   0.500000000001063
+  ],
+  [
+   0.16222496221168442,
+   -1.5611784461538964,
+   -0.2207222510553045,
+   0.21207305845146754,
+   0.22137319007065012,
+   0.8918725934008097,
+   -0.3325390288935997
+  ]
+ ],
+ "title": "10 triakis tetrahedron in a triakis tetrahedron",
+ "found_by": "joegun",
+ "credit": "joegun",
+ "source": "https://polypack.fly.dev",
+ "polypack_problem": "polyhedra/kttinktt/10",
+ "polypack_s": 2.599523187639643
+}

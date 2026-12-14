@@ -1,0 +1,108 @@
+{
+ "problem": "min/truncated_dodecahedron_in_truncated_dodecahedron",
+ "piece": "truncated_dodecahedron",
+ "container": "truncated_dodecahedron",
+ "n": 9,
+ "s": 2.61478,
+ "s_plus": "2.61478+",
+ "s_full": 2.6147891729372,
+ "measure": "edge length of the container divided by the edge length of the pieces",
+ "clearance": {
+  "min_pair_gap_target": 1e-07,
+  "wall_gap_target": 1e-07,
+  "min_pair_gap": 1.0000020488494723e-07,
+  "min_wall_gap": 1.00000247194032e-07
+ },
+ "format": "[x, y, z, qw, qx, qy, qz] per piece: a copy of the canonical piece solid (src/solids.json, 50-digit coordinates in src/solids_hp.json) rotated by the scalar-first quaternion q and centred at (x, y, z); container = s_full x canonical container solid, centred at the origin, canonical orientation",
+ "method": "basin hopping over rigid-body poses, local step a quadratic penalty method with the container scale as a variable (separating-plane overlap and containment penalties, L-BFGS, penalty weight raised until overlap vanishes); clearance added with src/claim.py make_claim_fast",
+ "date": "2026-12-05",
+ "pieces": [
+  [
+   -1.6538903795724644,
+   4.403051804209205,
+   -0.5232405290009965,
+   0.0002567630587262265,
+   0.309106570622849,
+   -0.5000482150527719,
+   0.8089529310738977
+  ],
+  [
+   0.23902803976477657,
+   -2.113762472804312,
+   4.227396959805746,
+   0.500074743103041,
+   -0.5001759599268933,
+   0.49979713459758957,
+   0.49995208237357847
+  ],
+  [
+   2.260133708159178,
+   2.9271769344955616,
+   2.911479331035703,
+   2.6547644493049297e-13,
+   0.8089759541804402,
+   0.3090466891594826,
+   -0.5000480471688782
+  ],
+  [
+   1.4605902228023433,
+   -2.3632849565724396,
+   -3.823875717293623,
+   0.3090169943746466,
+   -2.56339946435897e-13,
+   0.8090169943751533,
+   0.49999999999985284
+  ],
+  [
+   3.1012773380911227,
+   2.623257879303886,
+   -2.42120633214382,
+   0.0010051904780508968,
+   0.4996402881479782,
+   -0.8090806532915494,
+   -0.3094302320731249
+  ],
+  [
+   -2.9116830295163076,
+   0.03436445829946228,
+   -2.9270510419050644,
+   0.5000000000001834,
+   2.316685462969481e-12,
+   0.3090169943762836,
+   0.8090169943743238
+  ],
+  [
+   3.8085077049123344,
+   -1.4854561891686295,
+   0.5791335597948687,
+   0.4999999999984905,
+   -0.30901699437268837,
+   -0.8090169943767432,
+   3.6139624356486984e-14
+  ],
+  [
+   -4.188772785296355,
+   0.19342924793791066,
+   2.137766166146186,
+   5.8584631915948354e-05,
+   0.8089988888085945,
+   0.3090462859579367,
+   -0.5000111874847457
+  ],
+  [
+   -2.1090138036036197,
+   -4.228774484975933,
+   -0.17656851680105778,
+   0.0004979706282883,
+   0.8095860007045402,
+   -0.3082995373406221,
+   -0.4995214257307086
+  ]
+ ],
+ "title": "9 truncated dodecahedron in a truncated dodecahedron",
+ "found_by": "joegun",
+ "credit": "joegun",
+ "source": "https://polypack.fly.dev",
+ "polypack_problem": "polyhedra/tdointdo/9",
+ "polypack_s": 2.614789100348894
+}

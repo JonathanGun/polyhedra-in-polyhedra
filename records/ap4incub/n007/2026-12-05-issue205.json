@@ -1,0 +1,90 @@
+{
+ "problem": "min/antiprism4_in_cube",
+ "piece": "antiprism4",
+ "container": "cube",
+ "n": 7,
+ "s": 2.33972,
+ "s_plus": "2.33972+",
+ "s_full": 2.3397243158877,
+ "measure": "edge length of the container divided by the edge length of the pieces",
+ "clearance": {
+  "min_pair_gap_target": 1e-07,
+  "wall_gap_target": 1e-07,
+  "min_pair_gap": 1.0000020072038895e-07,
+  "min_wall_gap": 1.0000001848808893e-07
+ },
+ "format": "[x, y, z, qw, qx, qy, qz] per piece: a copy of the canonical piece solid (src/solids.json, 50-digit coordinates in src/solids_hp.json) rotated by the scalar-first quaternion q and centred at (x, y, z); container = s_full x canonical container solid, centred at the origin, canonical orientation",
+ "method": "basin hopping over rigid-body poses, local step a quadratic penalty method with the container scale as a variable (separating-plane overlap and containment penalties, L-BFGS, penalty weight raised until overlap vanishes); clearance added with src/claim.py make_claim_fast",
+ "date": "2026-12-05",
+ "pieces": [
+  [
+   0.19947308200981118,
+   -0.7393922345184913,
+   -0.5036248361585782,
+   0.6810500907831265,
+   -0.6949549123558824,
+   -0.16144958773440762,
+   -0.16474973219132347
+  ],
+  [
+   -0.5095258103826683,
+   -0.7494138021657563,
+   0.5125632393929903,
+   0.5870359595677279,
+   -0.5870359688856835,
+   -0.3941938278864787,
+   -0.39419383488970117
+  ],
+  [
+   0.3302566618309544,
+   0.3273618904103535,
+   -0.7176965748679189,
+   0.027656775080040316,
+   0.9740457734942707,
+   0.22398686735399206,
+   -0.017315229801103303
+  ],
+  [
+   -0.5193357494572749,
+   0.32137630154965097,
+   0.7058907093035768,
+   0.5874334046491392,
+   0.005014975708478921,
+   0.03535989989497353,
+   0.8084840892685408
+  ],
+  [
+   0.5193358261216781,
+   0.7154830799693845,
+   0.32551147788624446,
+   0.3538030840441748,
+   0.3855519275157509,
+   -0.594811685470951,
+   0.6102230311426523
+  ],
+  [
+   -0.7494129090064827,
+   0.4803889597305383,
+   -0.48059547262157803,
+   0.4096693377717598,
+   0.5763425979100499,
+   -0.40966901815517126,
+   -0.576343247629154
+  ],
+  [
+   0.688297894625139,
+   -0.3568396398160227,
+   0.5101674813967239,
+   0.36647949228224386,
+   0.5821079252814887,
+   -0.35780573117690734,
+   -0.6315205489910747
+  ]
+ ],
+ "title": "7 antiprism4 in a cube",
+ "found_by": "joegun",
+ "credit": "joegun",
+ "source": "https://polypack.fly.dev",
+ "polypack_problem": "polyhedra/ap4incub/7",
+ "polypack_s": 2.3397239403491223
+}

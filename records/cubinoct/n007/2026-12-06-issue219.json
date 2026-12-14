@@ -1,0 +1,90 @@
+{
+ "problem": "min/cube_in_octahedron",
+ "piece": "cube",
+ "container": "octahedron",
+ "n": 7,
+ "s": 3.28272,
+ "s_plus": "3.28272+",
+ "s_full": 3.2827227714801,
+ "measure": "edge length of the container divided by the edge length of the pieces",
+ "clearance": {
+  "min_pair_gap_target": 1e-07,
+  "wall_gap_target": 1e-07,
+  "min_pair_gap": 1.0000020067568727e-07,
+  "min_wall_gap": 1.0000002492738247e-07
+ },
+ "format": "[x, y, z, qw, qx, qy, qz] per piece: a copy of the canonical piece solid (src/solids.json, 50-digit coordinates in src/solids_hp.json) rotated by the scalar-first quaternion q and centred at (x, y, z); container = s_full x canonical container solid, centred at the origin, canonical orientation",
+ "method": "basin hopping over rigid-body poses, local step a quadratic penalty method with the container scale as a variable (separating-plane overlap and containment penalties, L-BFGS, penalty weight raised until overlap vanishes); clearance added with src/claim.py make_claim_fast",
+ "date": "2026-12-06",
+ "pieces": [
+  [
+   -0.11412847796849492,
+   8.099846677219634e-07,
+   -5.455454430578921e-08,
+   0.6541502754219837,
+   0.7563646059707865,
+   4.469281719424134e-12,
+   5.163250223743823e-12
+  ],
+  [
+   0.08704994057268585,
+   -1.025386357560831,
+   0.03675958051691496,
+   0.19548490205983252,
+   0.6749261271020064,
+   -0.6435075260824035,
+   -0.3035760858451284
+  ],
+  [
+   -1.1141285779703094,
+   3.747876715143323e-12,
+   -2.7427110405365703e-12,
+   0.3826834323662046,
+   -0.923879532510825,
+   -7.19910092574772e-12,
+   2.737259190990186e-13
+  ],
+  [
+   0.08705060024774895,
+   -0.03675988463620001,
+   -1.0253860784458289,
+   0.6919064394059198,
+   -0.5932558066539279,
+   0.31680004445821713,
+   -0.26258476500225864
+  ],
+  [
+   1.0929784229370971,
+   -7.440288143331867e-06,
+   4.324045096274787e-05,
+   0.6672618071021297,
+   -0.6390100141276069,
+   -0.2646667871312248,
+   -0.27636818633314303
+  ],
+  [
+   0.08705038582823744,
+   0.03676026837735924,
+   1.025386213070391,
+   0.6051703668487353,
+   0.7132634537328862,
+   -0.23381984930473024,
+   -0.2652401755547515
+  ],
+  [
+   0.08705095743484624,
+   1.0253858146182895,
+   -0.036758750270961094,
+   0.35288838148271695,
+   0.022217915596632463,
+   0.9322737048821162,
+   0.07643228131112054
+  ]
+ ],
+ "title": "7 cube in a octahedron",
+ "found_by": "joegun",
+ "credit": "joegun",
+ "source": "https://polypack.fly.dev",
+ "polypack_problem": "polyhedra/cubinoct/7",
+ "polypack_s": 3.2827223667291117
+}

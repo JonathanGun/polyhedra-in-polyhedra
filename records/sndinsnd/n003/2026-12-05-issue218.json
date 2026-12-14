@@ -1,0 +1,54 @@
+{
+ "problem": "min/snub_dodecahedron_in_snub_dodecahedron",
+ "piece": "snub_dodecahedron",
+ "container": "snub_dodecahedron",
+ "n": 3,
+ "s": 2.09776,
+ "s_plus": "2.09776+",
+ "s_full": 2.0977665807184,
+ "measure": "edge length of the container divided by the edge length of the pieces",
+ "clearance": {
+  "min_pair_gap_target": 1e-07,
+  "wall_gap_target": 1e-07,
+  "min_pair_gap": 1.0000020407766054e-07,
+  "min_wall_gap": 1.000000127149292e-07
+ },
+ "format": "[x, y, z, qw, qx, qy, qz] per piece: a copy of the canonical piece solid (src/solids.json, 50-digit coordinates in src/solids_hp.json) rotated by the scalar-first quaternion q and centred at (x, y, z); container = s_full x canonical container solid, centred at the origin, canonical orientation",
+ "method": "basin hopping over rigid-body poses, local step a quadratic penalty method with the container scale as a variable (separating-plane overlap and containment penalties, L-BFGS, penalty weight raised until overlap vanishes); clearance added with src/claim.py make_claim_fast",
+ "date": "2026-12-06",
+ "pieces": [
+  [
+   -1.5579402483248346,
+   0.8255014483048548,
+   1.558417377424075,
+   0.8031773540380693,
+   0.006168869699800697,
+   -0.2934293994741634,
+   0.5184276907450687
+  ],
+  [
+   -0.12719761986261288,
+   -2.102759467553415,
+   -0.8671741817910478,
+   0.7000678094616335,
+   0.19424129377817714,
+   -0.6753525329665279,
+   0.12678461327252927
+  ],
+  [
+   1.6398717799804992,
+   1.4693708208049108,
+   -0.7636685663032307,
+   0.48971175586285787,
+   0.025599141815000687,
+   0.8054598501211989,
+   0.33280851844685133
+  ]
+ ],
+ "title": "3 snub dodecahedron in a snub dodecahedron",
+ "found_by": "joegun",
+ "credit": "joegun",
+ "source": "https://polypack.fly.dev",
+ "polypack_problem": "polyhedra/sndinsnd/3",
+ "polypack_s": 2.097766502929947
+}

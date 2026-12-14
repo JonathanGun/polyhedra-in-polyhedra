@@ -1,0 +1,63 @@
+{
+ "problem": "min/pentagonal_hexecontahedron_in_pentagonal_hexecontahedron",
+ "piece": "pentagonal_hexecontahedron",
+ "container": "pentagonal_hexecontahedron",
+ "n": 4,
+ "s": 2.202,
+ "s_plus": "2.20200+",
+ "s_full": 2.2020096724574,
+ "measure": "linear size of the container divided by the linear size of the pieces (same canonical solid)",
+ "clearance": {
+  "min_pair_gap_target": 1e-07,
+  "wall_gap_target": 1e-07,
+  "min_pair_gap": 3.825775839881109e-07,
+  "min_wall_gap": 1.0000005268295808e-07
+ },
+ "format": "[x, y, z, qw, qx, qy, qz] per piece: a copy of the canonical piece solid (src/solids.json, 50-digit coordinates in src/solids_hp.json) rotated by the scalar-first quaternion q and centred at (x, y, z); container = s_full x canonical container solid, centred at the origin, canonical orientation",
+ "method": "basin hopping over rigid-body poses, local step a quadratic penalty method with the container scale as a variable (separating-plane overlap and containment penalties, L-BFGS, penalty weight raised until overlap vanishes); clearance added with src/claim.py make_claim_fast",
+ "date": "2026-12-06",
+ "pieces": [
+  [
+   -0.8886637367605059,
+   0.0019082807439879767,
+   2.3470193585483505,
+   0.4130019062430355,
+   0.5038342532905066,
+   0.6450562382301548,
+   -0.39935312715838167
+  ],
+  [
+   1.4910226506194606,
+   -1.9997551843936867,
+   -0.35503959526741613,
+   0.054389364244957855,
+   -0.6341739352236587,
+   -0.3662738808070848,
+   0.6787552292089435
+  ],
+  [
+   1.3246031325360292,
+   2.1392461981071054,
+   -0.4036885865899568,
+   0.8904465971635284,
+   0.3657030498460608,
+   -0.1656850812688314,
+   0.21427690211061837
+  ],
+  [
+   -1.934861125973922,
+   -0.05323274172126024,
+   -1.6484095447977318,
+   0.6049581536308744,
+   0.28877767090609274,
+   -0.43506094315040905,
+   -0.6011281601178342
+  ]
+ ],
+ "title": "4 pentagonal hexecontahedron in a pentagonal hexecontahedron",
+ "found_by": "joegun",
+ "credit": "joegun",
+ "source": "https://polypack.fly.dev",
+ "polypack_problem": "polyhedra/phcinphc/4",
+ "polypack_s": 2.202009778829654
+}

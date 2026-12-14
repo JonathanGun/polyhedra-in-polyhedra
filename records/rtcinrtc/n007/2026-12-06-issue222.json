@@ -1,0 +1,90 @@
+{
+ "problem": "min/rhombic_triacontahedron_in_rhombic_triacontahedron",
+ "piece": "rhombic_triacontahedron",
+ "container": "rhombic_triacontahedron",
+ "n": 7,
+ "s": 2.5165,
+ "s_plus": "2.51650+",
+ "s_full": 2.5165036663629,
+ "measure": "linear size of the container divided by the linear size of the pieces (same canonical solid)",
+ "clearance": {
+  "min_pair_gap_target": 1e-07,
+  "wall_gap_target": 1e-07,
+  "min_pair_gap": 1.0000020253461784e-07,
+  "min_wall_gap": 1.0000009176280855e-07
+ },
+ "format": "[x, y, z, qw, qx, qy, qz] per piece: a copy of the canonical piece solid (src/solids.json, 50-digit coordinates in src/solids_hp.json) rotated by the scalar-first quaternion q and centred at (x, y, z); container = s_full x canonical container solid, centred at the origin, canonical orientation",
+ "method": "basin hopping over rigid-body poses, local step a quadratic penalty method with the container scale as a variable (separating-plane overlap and containment penalties, L-BFGS, penalty weight raised until overlap vanishes); clearance added with src/claim.py make_claim_fast",
+ "date": "2026-12-06",
+ "pieces": [
+  [
+   1.3689933880810048,
+   -0.013906655620768413,
+   2.2112187368434846,
+   0.8091630336179282,
+   0.500091215000454,
+   0.3084831112966402,
+   0.0014600514874390234
+  ],
+  [
+   1.0741575935523555,
+   2.0794328799220927,
+   -0.00021466626549361924,
+   0.30901609272742536,
+   0.8090173389132478,
+   0.49999999977289245,
+   -5.569464662934086e-07
+  ],
+  [
+   1.0427908627673972,
+   -2.0905928217279364,
+   -0.011628456536328127,
+   0.5034654420262296,
+   0.3133574076138096,
+   0.805189212947008,
+   0.00012301489415331024
+  ],
+  [
+   -2.0045420860925893,
+   -1.4074375046610863,
+   -0.013911283550139925,
+   0.020677216414773714,
+   -0.43105028629019426,
+   -0.2066468102703548,
+   -0.8781031825563361
+  ],
+  [
+   -1.33453429679204,
+   1.2638876483278145,
+   1.4525085120069428,
+   0.8090167004102358,
+   -0.5000004756489158,
+   0.30901699436697755,
+   7.69606630118087e-07
+  ],
+  [
+   1.371690132107695,
+   -1.0978245919852833e-05,
+   -2.2194349866042726,
+   0.8090170484836015,
+   0.30901699416724965,
+   -1.4144409967629717e-07,
+   0.49999991257869253
+  ],
+  [
+   -1.3129935352831867,
+   1.2405186433200324,
+   -1.4747350459211535,
+   0.808745187134479,
+   -0.30885622335212387,
+   -0.00025166232933321965,
+   0.5005387020496535
+  ]
+ ],
+ "title": "7 rhombic triacontahedron in a rhombic triacontahedron",
+ "found_by": "joegun",
+ "credit": "joegun",
+ "source": "https://polypack.fly.dev",
+ "polypack_problem": "polyhedra/rtcinrtc/7",
+ "polypack_s": 2.51650354577722
+}

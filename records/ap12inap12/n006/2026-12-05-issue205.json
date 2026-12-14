@@ -1,0 +1,81 @@
+{
+ "problem": "min/antiprism12_in_antiprism12",
+ "piece": "antiprism12",
+ "container": "antiprism12",
+ "n": 6,
+ "s": 2.15271,
+ "s_plus": "2.15271+",
+ "s_full": 2.1527148543823,
+ "measure": "edge length of the container divided by the edge length of the pieces",
+ "clearance": {
+  "min_pair_gap_target": 1e-07,
+  "wall_gap_target": 1e-07,
+  "min_pair_gap": 1.0000020387550128e-07,
+  "min_wall_gap": 1.0000002814702924e-07
+ },
+ "format": "[x, y, z, qw, qx, qy, qz] per piece: a copy of the canonical piece solid (src/solids.json, 50-digit coordinates in src/solids_hp.json) rotated by the scalar-first quaternion q and centred at (x, y, z); container = s_full x canonical container solid, centred at the origin, canonical orientation",
+ "method": "basin hopping over rigid-body poses, local step a quadratic penalty method with the container scale as a variable (separating-plane overlap and containment penalties, L-BFGS, penalty weight raised until overlap vanishes); clearance added with src/claim.py make_claim_fast",
+ "date": "2026-12-05",
+ "pieces": [
+  [
+   -2.2250426842544777,
+   0.008460202711051292,
+   0.47924917900247305,
+   0.9658428196277209,
+   -0.0047112245687567405,
+   0.0008839063135837309,
+   0.2590842929362285
+  ],
+  [
+   1.1134365746115167,
+   -1.9285290568417828,
+   0.4976950397800623,
+   1.9896091461942057e-07,
+   -2.753790399147153e-07,
+   -3.397412898762892e-08,
+   -0.9999999999999418
+  ],
+  [
+   -1.5793272018572753,
+   1.5673596660321691,
+   -0.47927985393763184,
+   0.25908691988545074,
+   0.002703397237347935,
+   0.003948872707231864,
+   0.9658421537663333
+  ],
+  [
+   -0.549367187367152,
+   -2.08117176393971,
+   -0.375773987182865,
+   0.6086368319812269,
+   -0.0023597427015514074,
+   0.00032618076741749356,
+   0.7934453553814184
+  ],
+  [
+   2.15099471662236,
+   0.5763570876056894,
+   -0.497695190694193,
+   2.1101309639055767e-07,
+   0.9914448549850395,
+   -0.1305262407473696,
+   9.575666647450138e-08
+  ],
+  [
+   1.08315957503674,
+   1.8600678892529223,
+   0.37578125557714925,
+   0.1306866224728238,
+   0.002370554746864342,
+   0.0003236512835149886,
+   0.9914208402220948
+  ]
+ ],
+ "title": "6 antiprism12 in a antiprism12",
+ "found_by": "joegun",
+ "credit": "joegun",
+ "source": "https://polypack.fly.dev",
+ "polypack_problem": "polyhedra/ap12inap12/6",
+ "polypack_s": 2.1527145996484354
+}

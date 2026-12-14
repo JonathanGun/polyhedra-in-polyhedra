@@ -1,0 +1,99 @@
+{
+ "problem": "min/pentagonal_hexecontahedron_in_pentagonal_hexecontahedron",
+ "piece": "pentagonal_hexecontahedron",
+ "container": "pentagonal_hexecontahedron",
+ "n": 8,
+ "s": 2.62387,
+ "s_plus": "2.62387+",
+ "s_full": 2.6238790497564,
+ "measure": "linear size of the container divided by the linear size of the pieces (same canonical solid)",
+ "clearance": {
+  "min_pair_gap_target": 1e-07,
+  "wall_gap_target": 1e-07,
+  "min_pair_gap": 1.0000020461242825e-07,
+  "min_wall_gap": 1.0000003669574653e-07
+ },
+ "format": "[x, y, z, qw, qx, qy, qz] per piece: a copy of the canonical piece solid (src/solids.json, 50-digit coordinates in src/solids_hp.json) rotated by the scalar-first quaternion q and centred at (x, y, z); container = s_full x canonical container solid, centred at the origin, canonical orientation",
+ "method": "basin hopping over rigid-body poses, local step a quadratic penalty method with the container scale as a variable (separating-plane overlap and containment penalties, L-BFGS, penalty weight raised until overlap vanishes); clearance added with src/claim.py make_claim_fast",
+ "date": "2026-12-06",
+ "pieces": [
+  [
+   0.2624616584690834,
+   -1.7790624438274119,
+   -2.990952265351376,
+   0.8408462774849762,
+   -0.13198077631365288,
+   0.34568270951314123,
+   -0.3950469297019751
+  ],
+  [
+   1.163804324271674,
+   2.773099187198781,
+   1.5223894414712789,
+   0.2241973279231118,
+   0.5468635425286476,
+   -0.2648862064935002,
+   -0.7619128044695388
+  ],
+  [
+   -1.4679386352766692,
+   -3.0534116079386853,
+   0.5676371524138094,
+   0.40810343687201545,
+   0.1316601601714033,
+   -0.7648313539032788,
+   -0.48078080985347865
+  ],
+  [
+   0.26694164966377604,
+   2.3610745050122524,
+   -2.4514819262291723,
+   0.3469533907415411,
+   -0.23442764818942066,
+   0.16071335195229328,
+   0.8937775119802372
+  ],
+  [
+   3.2751661588103174,
+   -0.0030693594350542095,
+   -0.7257086365802398,
+   0.2571579543029633,
+   -0.034925746162898896,
+   0.9357905299571398,
+   0.23863374203204202
+  ],
+  [
+   -3.1109982533091465,
+   0.10984083754399458,
+   -1.5499299760450735,
+   0.21142204434543788,
+   -0.9507440916852509,
+   0.15003010594466085,
+   -0.16993339460099366
+  ],
+  [
+   -2.2207030936939036,
+   0.5579780829476908,
+   2.477185957185755,
+   0.5234322381345036,
+   -0.5082629106944455,
+   -0.09927039925598866,
+   0.6766335001501709
+  ],
+  [
+   1.5028518016855514,
+   -1.2248394953734107,
+   2.7601487208341022,
+   0.426178114783927,
+   -0.22085098968916436,
+   -0.6688256110914327,
+   -0.5676877282280339
+  ]
+ ],
+ "title": "8 pentagonal hexecontahedron in a pentagonal hexecontahedron",
+ "found_by": "joegun",
+ "credit": "joegun",
+ "source": "https://polypack.fly.dev",
+ "polypack_problem": "polyhedra/phcinphc/8",
+ "polypack_s": 2.6238789608666946
+}

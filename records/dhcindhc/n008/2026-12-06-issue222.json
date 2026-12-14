@@ -1,0 +1,99 @@
+{
+ "problem": "min/deltoidal_hexecontahedron_in_deltoidal_hexecontahedron",
+ "piece": "deltoidal_hexecontahedron",
+ "container": "deltoidal_hexecontahedron",
+ "n": 8,
+ "s": 2.63091,
+ "s_plus": "2.63091+",
+ "s_full": 2.630915249126,
+ "measure": "linear size of the container divided by the linear size of the pieces (same canonical solid)",
+ "clearance": {
+  "min_pair_gap_target": 1e-07,
+  "wall_gap_target": 1e-07,
+  "min_pair_gap": 1.000002034371749e-07,
+  "min_wall_gap": 1.0000008643373803e-07
+ },
+ "format": "[x, y, z, qw, qx, qy, qz] per piece: a copy of the canonical piece solid (src/solids.json, 50-digit coordinates in src/solids_hp.json) rotated by the scalar-first quaternion q and centred at (x, y, z); container = s_full x canonical container solid, centred at the origin, canonical orientation",
+ "method": "basin hopping over rigid-body poses, local step a quadratic penalty method with the container scale as a variable (separating-plane overlap and containment penalties, L-BFGS, penalty weight raised until overlap vanishes); clearance added with src/claim.py make_claim_fast",
+ "date": "2026-12-06",
+ "pieces": [
+  [
+   -3.349353806882967,
+   0.11905116331987564,
+   1.0017436094166072,
+   0.13219367714069227,
+   -0.5903731539069474,
+   -0.5300273553169531,
+   0.5941846291227185
+  ],
+  [
+   -0.8849640085067824,
+   3.2572662691573075,
+   -0.5189656461365876,
+   0.4975341742153851,
+   -0.15126128224785454,
+   -0.38418049051906256,
+   0.7628794928985064
+  ],
+  [
+   2.2474369859518792,
+   -1.982635727720351,
+   1.8381276034165048,
+   0.6268802220284674,
+   0.6654604567996776,
+   0.13589854348332045,
+   0.3817265428872034
+  ],
+  [
+   3.108340878295423,
+   1.9257183451616553,
+   0.20081766792967717,
+   0.6404874631182952,
+   -0.1742235067845676,
+   -0.24957590727247758,
+   -0.70507719136354
+  ],
+  [
+   -1.9908886185354415,
+   0.035988555457058306,
+   -3.092495807705015,
+   0.24656147187249258,
+   0.14411981790714387,
+   0.9569325211360606,
+   -0.0521255087904647
+  ],
+  [
+   2.0961880689911783,
+   -1.2459455338914494,
+   -2.4549474037850225,
+   0.5661395844593194,
+   0.5588559187394412,
+   -0.5543543657565606,
+   -0.24465745475003609
+  ],
+  [
+   -1.1597392116978937,
+   -3.274122177190132,
+   -0.4191071923132262,
+   0.4185550791017556,
+   -0.5519018624350485,
+   -0.6343147068283818,
+   -0.343308655148792
+  ],
+  [
+   0.04364296713249772,
+   1.407947001725831,
+   3.239169056524119,
+   0.17152141392337314,
+   -0.40356634601449404,
+   0.03779267990773378,
+   -0.8979344754911844
+  ]
+ ],
+ "title": "8 deltoidal hexecontahedron in a deltoidal hexecontahedron",
+ "found_by": "joegun",
+ "credit": "joegun",
+ "source": "https://polypack.fly.dev",
+ "polypack_problem": "polyhedra/dhcindhc/8",
+ "polypack_s": 2.6309151628889302
+}

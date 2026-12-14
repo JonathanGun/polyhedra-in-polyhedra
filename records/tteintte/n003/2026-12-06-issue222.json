@@ -1,0 +1,54 @@
+{
+ "problem": "min/truncated_tetrahedron_in_truncated_tetrahedron",
+ "piece": "truncated_tetrahedron",
+ "container": "truncated_tetrahedron",
+ "n": 3,
+ "s": 1.99976,
+ "s_plus": "1.99976+",
+ "s_full": 1.9997694489038,
+ "measure": "edge length of the container divided by the edge length of the pieces",
+ "clearance": {
+  "min_pair_gap_target": 1e-07,
+  "wall_gap_target": 1e-07,
+  "min_pair_gap": 1.0000020171428435e-07,
+  "min_wall_gap": 1.0000001648968748e-07
+ },
+ "format": "[x, y, z, qw, qx, qy, qz] per piece: a copy of the canonical piece solid (src/solids.json, 50-digit coordinates in src/solids_hp.json) rotated by the scalar-first quaternion q and centred at (x, y, z); container = s_full x canonical container solid, centred at the origin, canonical orientation",
+ "method": "basin hopping over rigid-body poses, local step a quadratic penalty method with the container scale as a variable (separating-plane overlap and containment penalties, L-BFGS, penalty weight raised until overlap vanishes); clearance added with src/claim.py make_claim_fast",
+ "date": "2026-12-06",
+ "pieces": [
+  [
+   0.5224982379488188,
+   0.8815619116814645,
+   0.35235787185853756,
+   0.5016525244153036,
+   0.49553855902053334,
+   0.4994231565152802,
+   0.5033515590597895
+  ],
+  [
+   -1.008188973641639,
+   -0.32836170461048864,
+   0.3805880036583246,
+   0.018829205023756367,
+   0.01882919137552415,
+   0.9994680492018422,
+   0.018829264855038146
+  ],
+  [
+   0.3533481572443718,
+   -0.35576846375753696,
+   -1.056737941505311,
+   8.78948700489571e-05,
+   0.0006806600661783927,
+   -0.9999996905383642,
+   -0.00038457709491638637
+  ]
+ ],
+ "title": "3 truncated tetrahedron in a truncated tetrahedron",
+ "found_by": "joegun",
+ "credit": "joegun",
+ "source": "https://polypack.fly.dev",
+ "polypack_problem": "polyhedra/tteintte/3",
+ "polypack_s": 1.9997692266662643
+}

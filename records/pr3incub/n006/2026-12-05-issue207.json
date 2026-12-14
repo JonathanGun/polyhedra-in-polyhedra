@@ -1,0 +1,81 @@
+{
+ "problem": "min/prism3_in_cube",
+ "piece": "prism3",
+ "container": "cube",
+ "n": 6,
+ "s": 1.78195,
+ "s_plus": "1.78195+",
+ "s_full": 1.7819573244485,
+ "measure": "edge length of the container divided by the edge length of the pieces",
+ "clearance": {
+  "min_pair_gap_target": 1e-07,
+  "wall_gap_target": 1e-07,
+  "min_pair_gap": 1.0000020067328429e-07,
+  "min_wall_gap": 1.0000002836907385e-07
+ },
+ "format": "[x, y, z, qw, qx, qy, qz] per piece: a copy of the canonical piece solid (src/solids.json, 50-digit coordinates in src/solids_hp.json) rotated by the scalar-first quaternion q and centred at (x, y, z); container = s_full x canonical container solid, centred at the origin, canonical orientation",
+ "method": "basin hopping over rigid-body poses, local step a quadratic penalty method with the container scale as a variable (separating-plane overlap and containment penalties, L-BFGS, penalty weight raised until overlap vanishes); clearance added with src/claim.py make_claim_fast",
+ "date": "2026-12-05",
+ "pieces": [
+  [
+   0.39097852402185357,
+   0.6023034276095994,
+   0.39097851443479537,
+   0.49999999997823463,
+   0.5000000000283189,
+   -0.5000000000085097,
+   -0.4999999999849369
+  ],
+  [
+   -0.39097852401031546,
+   0.39097853362247487,
+   -0.6023034275422186,
+   2.855343590254045e-12,
+   -0.7071067811889603,
+   -5.909219304123317e-12,
+   -0.7071067811841348
+  ],
+  [
+   -0.5310138036997765,
+   -0.10444687039251281,
+   0.23226758577568896,
+   0.5441189695040155,
+   -0.1457962384885038,
+   0.21384750391709365,
+   0.7980897499259845
+  ],
+  [
+   -0.3909785240220171,
+   -0.6023034084123826,
+   -0.3909785335505422,
+   0.18301270191250438,
+   -0.6830127018658978,
+   0.18301270189012814,
+   -0.6830127019136659
+  ],
+  [
+   0.5310138036997233,
+   0.10444688958952884,
+   -0.23226760489134116,
+   0.870265725234491,
+   -0.23318699826582612,
+   0.11229925168382156,
+   0.41910651318383596
+  ],
+  [
+   0.39097852401033445,
+   -0.390978514425199,
+   0.6023034084265423,
+   0.6123724356949284,
+   -0.35355339058957874,
+   -0.6123724356950888,
+   0.3535533905996914
+  ]
+ ],
+ "title": "6 prism3 in a cube",
+ "found_by": "joegun",
+ "credit": "joegun",
+ "source": "https://polypack.fly.dev",
+ "polypack_problem": "polyhedra/pr3incub/6",
+ "polypack_s": 1.7819569427828106
+}

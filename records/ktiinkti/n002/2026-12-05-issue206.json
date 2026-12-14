@@ -1,0 +1,45 @@
+{
+ "problem": "min/triakis_icosahedron_in_triakis_icosahedron",
+ "piece": "triakis_icosahedron",
+ "container": "triakis_icosahedron",
+ "n": 2,
+ "s": 1.99083,
+ "s_plus": "1.99083+",
+ "s_full": 1.9908390569366,
+ "measure": "linear size of the container divided by the linear size of the pieces (same canonical solid)",
+ "clearance": {
+  "min_pair_gap_target": 1e-07,
+  "wall_gap_target": 1e-07,
+  "min_pair_gap": 1.0000020603366621e-07,
+  "min_wall_gap": 1.000001663697958e-07
+ },
+ "format": "[x, y, z, qw, qx, qy, qz] per piece: a copy of the canonical piece solid (src/solids.json, 50-digit coordinates in src/solids_hp.json) rotated by the scalar-first quaternion q and centred at (x, y, z); container = s_full x canonical container solid, centred at the origin, canonical orientation",
+ "method": "basin hopping over rigid-body poses, local step a quadratic penalty method with the container scale as a variable (separating-plane overlap and containment penalties, L-BFGS, penalty weight raised until overlap vanishes); clearance added with src/claim.py make_claim_fast",
+ "date": "2026-12-05",
+ "pieces": [
+  [
+   -2.0397284811611764,
+   -0.006652571376189155,
+   -2.355754810994364,
+   0.11395198497533553,
+   -0.9570339773033533,
+   -0.2665409736791391,
+   0.00753795444946594
+  ],
+  [
+   2.0397284997151273,
+   0.006652554062620825,
+   2.3557547738225724,
+   0.43510858327303065,
+   0.24708030007914117,
+   -0.7149514033171142,
+   -0.4883403904755645
+  ]
+ ],
+ "title": "2 triakis icosahedron in a triakis icosahedron",
+ "found_by": "joegun",
+ "credit": "joegun",
+ "source": "https://polypack.fly.dev",
+ "polypack_problem": "polyhedra/ktiinkti/2",
+ "polypack_s": 1.9908390047262159
+}

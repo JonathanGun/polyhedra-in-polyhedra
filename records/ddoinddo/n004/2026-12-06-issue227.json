@@ -1,0 +1,63 @@
+{
+ "problem": "min/disdyakis_dodecahedron_in_disdyakis_dodecahedron",
+ "piece": "disdyakis_dodecahedron",
+ "container": "disdyakis_dodecahedron",
+ "n": 4,
+ "s": 2.1598,
+ "s_plus": "2.15980+",
+ "s_full": 2.1598088059081,
+ "measure": "linear size of the container divided by the linear size of the pieces (same canonical solid)",
+ "clearance": {
+  "min_pair_gap_target": 1e-07,
+  "wall_gap_target": 1e-07,
+  "min_pair_gap": 1.0000020370428021e-07,
+  "min_wall_gap": 1.0000008909827329e-07
+ },
+ "format": "[x, y, z, qw, qx, qy, qz] per piece: a copy of the canonical piece solid (src/solids.json, 50-digit coordinates in src/solids_hp.json) rotated by the scalar-first quaternion q and centred at (x, y, z); container = s_full x canonical container solid, centred at the origin, canonical orientation",
+ "method": "basin hopping over rigid-body poses, local step a quadratic penalty method with the container scale as a variable (separating-plane overlap and containment penalties, L-BFGS, penalty weight raised until overlap vanishes); clearance added with src/claim.py make_claim_fast",
+ "date": "2026-12-06",
+ "pieces": [
+  [
+   -0.845561895602794,
+   -0.5223418485494369,
+   2.4333218969909316,
+   8.221570380260537e-12,
+   -0.6532328096106538,
+   -0.5221456539415623,
+   -0.5483163434716403
+  ],
+  [
+   -1.2792701130075235,
+   -0.6745158158859632,
+   -2.0646176038524517,
+   0.7779054182856115,
+   0.032725623935736844,
+   0.4478993499963771,
+   -0.4395206093151123
+  ],
+  [
+   2.784053603717137,
+   -0.42888161540633396,
+   -0.18554625263859195,
+   0.013640610233463206,
+   0.696046602462617,
+   0.7153373384416039,
+   -0.06021256666169258
+  ],
+  [
+   -6.62124445907249e-07,
+   3.1029714711038,
+   -3.11312725906947e-07,
+   1.0629642929432539e-06,
+   -2.054953021332146e-07,
+   0.9999999999994122,
+   5.8068923269596526e-08
+  ]
+ ],
+ "title": "4 disdyakis dodecahedron in a disdyakis dodecahedron",
+ "found_by": "joegun",
+ "credit": "joegun",
+ "source": "https://polypack.fly.dev",
+ "polypack_problem": "polyhedra/ddoinddo/4",
+ "polypack_s": 2.1598087344076733
+}

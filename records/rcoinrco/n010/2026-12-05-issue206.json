@@ -1,0 +1,117 @@
+{
+ "problem": "min/rhombicuboctahedron_in_rhombicuboctahedron",
+ "piece": "rhombicuboctahedron",
+ "container": "rhombicuboctahedron",
+ "n": 10,
+ "s": 2.7891,
+ "s_plus": "2.78910+",
+ "s_full": 2.789100741039,
+ "measure": "edge length of the container divided by the edge length of the pieces",
+ "clearance": {
+  "min_pair_gap_target": 1e-07,
+  "wall_gap_target": 1e-07,
+  "min_pair_gap": 1.0000020239109311e-07,
+  "min_wall_gap": 1.0000009975641433e-07
+ },
+ "format": "[x, y, z, qw, qx, qy, qz] per piece: a copy of the canonical piece solid (src/solids.json, 50-digit coordinates in src/solids_hp.json) rotated by the scalar-first quaternion q and centred at (x, y, z); container = s_full x canonical container solid, centred at the origin, canonical orientation",
+ "method": "basin hopping over rigid-body poses, local step a quadratic penalty method with the container scale as a variable (separating-plane overlap and containment penalties, L-BFGS, penalty weight raised until overlap vanishes); clearance added with src/claim.py make_claim_fast",
+ "date": "2026-12-05",
+ "pieces": [
+  [
+   -1.83527008629831,
+   -1.0073870750147345,
+   -1.0888611558744337,
+   0.3185449063860006,
+   0.28988569745674875,
+   -0.8839403423074566,
+   0.1820573982757228
+  ],
+  [
+   1.2919511714914884,
+   1.5448068187587558,
+   1.228314715080967,
+   0.9285512143590009,
+   -0.05696215369369823,
+   0.06819881754021952,
+   0.3604120928119868
+  ],
+  [
+   0.17573193832402767,
+   -2.1596355282726947,
+   0.06896644164195541,
+   0.38105674952417773,
+   0.9199523727311482,
+   -0.03524717080522429,
+   0.08509419779647814
+  ],
+  [
+   2.1596355321271736,
+   -0.48703706212240583,
+   -0.20048504319238766,
+   0.6566745311290249,
+   -0.26225666846380813,
+   0.2788955453059713,
+   -0.6497824826980368
+  ],
+  [
+   -1.536593259703517,
+   -0.9849024042483219,
+   1.3943716975527678,
+   0.29050840385609294,
+   0.6905992853150967,
+   -0.29828048526697043,
+   -0.5913596591924102
+  ],
+  [
+   1.2153614785682274,
+   1.5740417788385856,
+   -1.243261874885776,
+   0.6122610906267705,
+   -0.6941853924988526,
+   -0.2450411892296086,
+   -0.28844031154932326
+  ],
+  [
+   0.5074385247314195,
+   -0.7690665104894611,
+   -2.1427019337475772,
+   0.07543054990340144,
+   -0.19423321027516857,
+   0.9087903792257065,
+   -0.36150205918399575
+  ],
+  [
+   0.8286748946946808,
+   -0.7478351651935148,
+   2.0777572431146787,
+   0.7272191051809752,
+   0.5775140121774459,
+   0.23071304382948526,
+   0.29051924240129906
+  ],
+  [
+   -1.2378051834010795,
+   1.5189382626902426,
+   1.3083292640207773,
+   0.3800302580268886,
+   0.43289218528189904,
+   -0.8026531863635947,
+   -0.15469072799055225
+  ],
+  [
+   -1.2610993858904775,
+   1.5367672421667025,
+   -1.2672060825071871,
+   0.8737781539664013,
+   -0.37791459654861403,
+   0.15870372473280403,
+   0.26173540670398526
+  ]
+ ],
+ "title": "10 rhombicuboctahedron in a rhombicuboctahedron",
+ "found_by": "joegun",
+ "credit": "joegun",
+ "source": "https://polypack.fly.dev",
+ "polypack_problem": "polyhedra/rcoinrco/10",
+ "polypack_s": 2.7891005822862924
+}

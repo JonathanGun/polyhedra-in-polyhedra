@@ -1,0 +1,99 @@
+{
+ "problem": "min/prism3_l2_in_cube",
+ "piece": "prism3_l2",
+ "container": "cube",
+ "n": 8,
+ "s": 2.09807,
+ "s_plus": "2.09807+",
+ "s_full": 2.0980766747762,
+ "measure": "linear size of the container divided by the linear size of the pieces (same canonical solid)",
+ "clearance": {
+  "min_pair_gap_target": 1e-07,
+  "wall_gap_target": 1e-07,
+  "min_pair_gap": 1.0000020054508676e-07,
+  "min_wall_gap": 1.0000000583154645e-07
+ },
+ "format": "[x, y, z, qw, qx, qy, qz] per piece: a copy of the canonical piece solid (src/solids.json, 50-digit coordinates in src/solids_hp.json) rotated by the scalar-first quaternion q and centred at (x, y, z); container = s_full x canonical container solid, centred at the origin, canonical orientation",
+ "method": "basin hopping over rigid-body poses, local step a quadratic penalty method with the container edge as a variable (separating-plane overlap and containment penalties, L-BFGS, penalty weight raised until overlap vanishes); warm starts from n+1 packings with one prism deleted and from rescaled packings of sibling prism lengths; clearance added with src/claim.py make_claim_fast",
+ "date": "2026-12-04",
+ "pieces": [
+  [
+   -0.014809548036055865,
+   0.03117690217770376,
+   0.7603631027593979,
+   0.5000000820147404,
+   -0.49999991799081206,
+   0.5000000820100616,
+   0.4999999179843592
+  ],
+  [
+   -0.760363102755656,
+   0.006101389375970788,
+   0.4743491827277912,
+   0.35355349103026995,
+   -0.35355329014272563,
+   0.612372261725929,
+   0.6123726096734186
+  ],
+  [
+   0.7603631027537169,
+   -0.03200428323080316,
+   -0.47434916110185765,
+   0.6123722617175105,
+   -0.6123726096673773,
+   0.35355349104371486,
+   0.3535532901543255
+  ],
+  [
+   0.47168791816716443,
+   -0.04452198212277503,
+   0.025650932630626063,
+   0.35355329014819836,
+   -0.35355349103789024,
+   -0.61237260967089,
+   -0.6123722617208982
+  ],
+  [
+   -0.4716879181674111,
+   -0.049037953263538894,
+   -0.0256509352217871,
+   0.6123726096697946,
+   -0.6123722617220523,
+   -0.35355329014911,
+   -0.35355349103687694
+  ],
+  [
+   0.7603631027555819,
+   0.007501816073839811,
+   0.525650989690074,
+   0.6123722617244954,
+   -0.612372609674825,
+   0.3535534910311916,
+   0.3535532901418508
+  ],
+  [
+   0.014809563281264173,
+   -0.015295616983505624,
+   -0.7603631027876129,
+   0.50000008200924,
+   -0.49999991798531607,
+   -0.5000000820147894,
+   -0.4999999179906278
+  ],
+  [
+   -0.7603631027538676,
+   0.03444532899296035,
+   -0.5256509744067069,
+   0.35355349104306866,
+   -0.3535532901549833,
+   0.6123722617185855,
+   0.6123726096662957
+  ]
+ ],
+ "title": "8 triangular prisms of height 2 in a cube",
+ "found_by": "joegun",
+ "credit": "joegun",
+ "source": "https://polypack.fly.dev",
+ "polypack_problem": "polyhedra/pr3l2incub/8",
+ "polypack_s": 2.09807621147094
+}

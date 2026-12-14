@@ -1,0 +1,99 @@
+{
+ "problem": "min/disdyakis_triacontahedron_in_disdyakis_triacontahedron",
+ "piece": "disdyakis_triacontahedron",
+ "container": "disdyakis_triacontahedron",
+ "n": 8,
+ "s": 2.61481,
+ "s_plus": "2.61481+",
+ "s_full": 2.6148117308507,
+ "measure": "linear size of the container divided by the linear size of the pieces (same canonical solid)",
+ "clearance": {
+  "min_pair_gap_target": 1e-07,
+  "wall_gap_target": 1e-07,
+  "min_pair_gap": 1.0000019771154273e-07,
+  "min_wall_gap": 1.0000016459343897e-07
+ },
+ "format": "[x, y, z, qw, qx, qy, qz] per piece: a copy of the canonical piece solid (src/solids.json, 50-digit coordinates in src/solids_hp.json) rotated by the scalar-first quaternion q and centred at (x, y, z); container = s_full x canonical container solid, centred at the origin, canonical orientation",
+ "method": "basin hopping over rigid-body poses, local step a quadratic penalty method with the container scale as a variable (separating-plane overlap and containment penalties, L-BFGS, penalty weight raised until overlap vanishes); clearance added with src/claim.py make_claim_fast",
+ "date": "2026-12-05",
+ "pieces": [
+  [
+   3.094250035958636,
+   -0.2119603382708147,
+   5.6980208291455705,
+   0.9999998160246545,
+   -0.0005095731811673879,
+   -0.00032701043951354164,
+   3.67423819454035e-05
+  ],
+  [
+   -5.618376523549287,
+   0.6007124701251059,
+   -2.359325118390902,
+   0.9999992184679403,
+   0.0011267666041639532,
+   -0.000329036564449367,
+   0.0004303434299766344
+  ],
+  [
+   2.656651325442845,
+   -5.512741835493937,
+   0.2512029057125329,
+   0.9999556283753549,
+   -0.005002878205074814,
+   0.007940542494114468,
+   -0.0008125730819285463
+  ],
+  [
+   -3.5995460054330572,
+   -3.238083760292097,
+   3.8234195424911728,
+   0.9999997380235144,
+   0.00030934273266393293,
+   0.00050554643355822,
+   -0.00041555117598161985
+  ],
+  [
+   -0.0004704854823612063,
+   5.671737846547177,
+   -3.504775025167555,
+   0.9999998632819438,
+   8.462142118139522e-05,
+   -0.0004773786111956773,
+   0.00019592082696388513
+  ],
+  [
+   5.793677905379735,
+   1.4111165757340478,
+   -1.1848817030730603,
+   0.999999690210404,
+   -0.0007733995280638684,
+   -0.00010358408985680673,
+   0.00010345338273899395
+  ],
+  [
+   -2.6150619450309134,
+   4.242118601690084,
+   3.4799733135820694,
+   0.9999993553244706,
+   0.0005030120235337656,
+   -0.0008693628178664879,
+   -0.0005296582280019005
+  ],
+  [
+   0.7238248674436698,
+   -1.5261474066168912,
+   -5.83982357523723,
+   0.9999993090809605,
+   -1.6657881885770752e-05,
+   0.00024018579345720748,
+   0.0011505958897089883
+  ]
+ ],
+ "title": "8 disdyakis triacontahedron in a disdyakis triacontahedron",
+ "found_by": "joegun",
+ "credit": "joegun",
+ "source": "https://polypack.fly.dev",
+ "polypack_problem": "polyhedra/dtcindtc/8",
+ "polypack_s": 2.6148116795247294
+}

@@ -1,0 +1,90 @@
+{
+ "problem": "min/pentagonal_icositetrahedron_in_pentagonal_icositetrahedron",
+ "piece": "pentagonal_icositetrahedron",
+ "container": "pentagonal_icositetrahedron",
+ "n": 7,
+ "s": 2.55218,
+ "s_plus": "2.55218+",
+ "s_full": 2.5521826434373,
+ "measure": "linear size of the container divided by the linear size of the pieces (same canonical solid)",
+ "clearance": {
+  "min_pair_gap_target": 1e-07,
+  "wall_gap_target": 1e-07,
+  "min_pair_gap": 1.0000020218792401e-07,
+  "min_wall_gap": 1.0000007266697253e-07
+ },
+ "format": "[x, y, z, qw, qx, qy, qz] per piece: a copy of the canonical piece solid (src/solids.json, 50-digit coordinates in src/solids_hp.json) rotated by the scalar-first quaternion q and centred at (x, y, z); container = s_full x canonical container solid, centred at the origin, canonical orientation",
+ "method": "basin hopping over rigid-body poses, local step a quadratic penalty method with the container scale as a variable (separating-plane overlap and containment penalties, L-BFGS, penalty weight raised until overlap vanishes); clearance added with src/claim.py make_claim_fast",
+ "date": "2026-12-05",
+ "pieces": [
+  [
+   -1.526053894453064,
+   -1.0714105472057054,
+   -0.04843904461237976,
+   0.09945775592640152,
+   -0.3497112089734041,
+   -0.6445428961067896,
+   0.6725880464167623
+  ],
+  [
+   0.46013870951828945,
+   1.3724213773652538,
+   -1.179948758614584,
+   0.5671760410750952,
+   -0.07822814037054034,
+   0.6778050042348535,
+   0.4612722327636245
+  ],
+  [
+   1.998551451282486,
+   -0.037364471906415266,
+   -0.07703908825859891,
+   0.4576436519398952,
+   0.6664675880884349,
+   -0.15500794005011428,
+   -0.5677638420929256
+  ],
+  [
+   0.45171699541423516,
+   -1.431695905394426,
+   1.11965732752274,
+   0.7800280373186331,
+   -0.42005546790672416,
+   0.2873438717187579,
+   -0.36406478031276013
+  ],
+  [
+   0.2564527774251467,
+   -0.9940890517036532,
+   -1.5355530422228796,
+   0.9767541683794234,
+   0.13662151207548617,
+   0.11813243887330685,
+   0.11545814773099868
+  ],
+  [
+   -1.4440854534463192,
+   1.2376115268617829,
+   0.17428940512536537,
+   0.6317857339048913,
+   -0.1707411622029768,
+   0.5890299762165738,
+   0.474065321535057
+  ],
+  [
+   0.5584337880373276,
+   0.9851982467079718,
+   1.5183203980660271,
+   0.7788705163238157,
+   -0.5161274682698512,
+   -0.17020465020178802,
+   0.31305515863584427
+  ]
+ ],
+ "title": "7 pentagonal icositetrahedron in a pentagonal icositetrahedron",
+ "found_by": "joegun",
+ "credit": "joegun",
+ "source": "https://polypack.fly.dev",
+ "polypack_problem": "polyhedra/pitinpit/7",
+ "polypack_s": 2.5521824849704493
+}

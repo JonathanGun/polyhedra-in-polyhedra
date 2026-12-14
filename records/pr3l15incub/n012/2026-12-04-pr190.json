@@ -1,0 +1,151 @@
+{
+ "problem": "min/prism3_l15_in_cube",
+ "piece": "prism3_l15",
+ "container": "cube",
+ "n": 12,
+ "s": 2.36602,
+ "s_plus": "2.36602+",
+ "s_full": 2.3660257315829,
+ "measure": "linear size of the container divided by the linear size of the pieces (same canonical solid)",
+ "clearance": {
+  "min_pair_gap_target": 1e-07,
+  "wall_gap_target": 1e-07,
+  "min_pair_gap": 1.0000020086558055e-07,
+  "min_wall_gap": 1.0000000671972487e-07
+ },
+ "format": "[x, y, z, qw, qx, qy, qz] per piece: a copy of the canonical piece solid (src/solids.json, 50-digit coordinates in src/solids_hp.json) rotated by the scalar-first quaternion q and centred at (x, y, z); container = s_full x canonical container solid, centred at the origin, canonical orientation",
+ "method": "generalized soft-to-rigid homotopy (r-rounding of the solid hardened under inward pressure), basin hopping, then sequential-LP / SLSQP tightening with per-pair separating planes",
+ "date": "2026-12-04",
+ "pieces": [
+  [
+   -0.13237975856210377,
+   -0.4330127657691695,
+   -0.8943376311892185,
+   0.18301270190101065,
+   0.1830127018834273,
+   0.6830127018960683,
+   -0.6830127018883705
+  ],
+  [
+   -0.6767022995447749,
+   -0.4330127657700053,
+   -0.6056624688345796,
+   0.6830127018945538,
+   0.6830127018887213,
+   -0.18301270190600427,
+   0.18301270188277766
+  ],
+  [
+   0.6615597059918314,
+   0.8942307053245824,
+   0.43301276576437336,
+   0.707091922470105,
+   1.546253749516283e-12,
+   -2.8404802956209153e-12,
+   -0.7071216395907646
+  ],
+  [
+   -0.8939771382911865,
+   0.28204589220593074,
+   0.43301276576256537,
+   0.5000038420260022,
+   1.6123129672124044e-12,
+   -4.558299613941581e-12,
+   -0.8660231855783289
+  ],
+  [
+   0.06886562060276319,
+   -0.8756778714005482,
+   0.43301276577328,
+   0.2406508529062958,
+   -1.386275748918668e-11,
+   8.233488604965421e-12,
+   -0.9706117488447543
+  ],
+  [
+   0.5891788074647006,
+   -0.6064416007293838,
+   0.43301276571823855,
+   0.9725721096530824,
+   7.235568402321325e-11,
+   -2.3090671988411996e-11,
+   0.232601572490284
+  ],
+  [
+   0.8567050190503389,
+   0.10052715443323326,
+   0.43301276576407416,
+   0.03851776285324998,
+   1.5057503168808046e-12,
+   2.5256974152499908e-12,
+   -0.9992579156277828
+  ],
+  [
+   -0.8151751031585911,
+   -0.7377346238428136,
+   0.4330127657653622,
+   0.9965269163406796,
+   1.8433406530922698e-12,
+   -2.4177507041605293e-12,
+   -0.08327127360942821
+  ],
+  [
+   0.16001710019303067,
+   0.6055955464422281,
+   0.43301276576007747,
+   2.154512081259064e-12,
+   -0.9657842539477584,
+   0.2593468234364398,
+   -6.313625719898361e-12
+  ],
+  [
+   -0.4455511919549559,
+   -0.25338128426675083,
+   0.43301276577759457,
+   8.959282100698932e-12,
+   0.11470061197115529,
+   0.9934001055030357,
+   3.5922317997487105e-12
+  ],
+  [
+   -0.3707169492987543,
+   0.8943376311876244,
+   -0.3598922290246817,
+   0.006697411880013414,
+   0.7070750629699761,
+   -0.7070750629700567,
+   -0.006697411888503923
+  ],
+  [
+   0.6827231984688006,
+   0.4327907416846756,
+   -0.6056624688388151,
+   0.18293584170040053,
+   -0.18308955975629132,
+   -0.6829921032529469,
+   -0.683033291885344
+  ]
+ ],
+ "record_id": "pr3l15incub_n12",
+ "title": "12 triangular prisms of height 1.5 in a cube",
+ "family": "prisms",
+ "source": {
+  "hash": "ff4cf72feec15b46",
+  "clear": 1e-07,
+  "cap": 2.4114382778687
+ },
+ "s_tight": 2.366025531583,
+ "closed_form_conjecture": null,
+ "volume_lower_bound": 1.982703228250094,
+ "found_by": "joegun (community contribution, https://github.com/alejandrozu/platonic-packing/pull/190)",
+ "credit": "soft-to-rigid method by Yohei Nakajima (2026); generalization to Archimedean, Catalan, prism and antiprism solids, basin-hopping search and certification developed with Claude (Anthropic) under Alejandro Zarzuelo's direction",
+ "certificate": "exact certificate: certify_general.py (src/solids_exact.json)",
+ "search": {
+  "move": "community",
+  "lineage": "joegun",
+  "issue": "https://github.com/alejandrozu/platonic-packing/pull/190",
+  "submitted_by": "JonathanGun",
+  "record_file": "records/community/pr3l15incub/pr3l15incub_n12_submission_190_b6288fa241c2.json"
+ },
+ "density": 0.5884570235384131
+}
